@@ -1,0 +1,120 @@
+{
+  "id": "a2-u01",
+  "level": "A2",
+  "order": 1,
+  "title": "Das Wochenende",
+  "subtitle": "The Perfect Tense",
+  "description": "Learn to talk about the past and your weekend using the Perfekt tense with haben and sein.",
+  "color": "#1CB0F6",
+  "icon": "📅",
+  "skills": [
+    {
+      "id": "a2-u01-s1",
+      "order": 1,
+      "title": "Perfekt with haben",
+      "tip": "Most German verbs form the Perfekt with **haben** plus a past participle at the end of the sentence. For example, *spielen* becomes **Ich habe gespielt** (I played). Regular participles follow the pattern **ge-** + stem + **-t**, as in **gemacht**, **gespielt**, **gekauft**. Remember: the participle always goes to the *end* of the clause.",
+      "vocab": [
+        { "de": "das Wochenende", "en": "weekend", "pos": "noun", "gender": "das" },
+        { "de": "gespielt", "en": "played", "pos": "participle" },
+        { "de": "gemacht", "en": "made/done", "pos": "participle" },
+        { "de": "gekauft", "en": "bought", "pos": "participle" },
+        { "de": "gearbeitet", "en": "worked", "pos": "participle" },
+        { "de": "gelernt", "en": "learned/studied", "pos": "participle" },
+        { "de": "gekocht", "en": "cooked", "pos": "participle" },
+        { "de": "gehört", "en": "heard/listened", "pos": "participle" },
+        { "de": "gesehen", "en": "seen/watched", "pos": "participle" },
+        { "de": "der Film", "en": "film/movie", "pos": "noun", "gender": "der" },
+        { "de": "die Musik", "en": "music", "pos": "noun", "gender": "die" },
+        { "de": "gestern", "en": "yesterday", "pos": "adverb" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u01-s1-l1",
+          "order": 1,
+          "title": "What did you do?",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Ich habe Fußball gespielt.", "promptLang": "de", "answerLang": "en", "correct": "I played football", "options": ["I played football", "I play football", "I will play football", "I am playing football"] },
+            { "type": "fill_blank", "sentence": "Ich ___ einen Film gesehen.", "correct": "habe", "options": ["habe", "bin", "hat"], "translation": "I watched a film." },
+            { "type": "select_translation", "prompt": "We bought a car.", "promptLang": "en", "answerLang": "de", "correct": "Wir haben ein Auto gekauft.", "options": ["Wir haben ein Auto gekauft.", "Wir sind ein Auto gefahren.", "Wir kaufen ein Auto.", "Wir haben ein Auto gespielt."] },
+            { "type": "word_bank", "prompt": "Am Wochenende habe ich Musik gehört.", "promptLang": "de", "answerLang": "en", "answer": "At the weekend I listened to music", "bank": ["At", "the", "weekend", "I", "listened", "to", "music", "played", "watched"] },
+            { "type": "fill_blank", "sentence": "Was ___ du gestern gemacht?", "correct": "hast", "options": ["hast", "bist", "habt"], "translation": "What did you do yesterday?" },
+            { "type": "match_pairs", "pairs": [ {"de":"gespielt","en":"played"}, {"de":"gekauft","en":"bought"}, {"de":"gemacht","en":"made/done"}, {"de":"gehört","en":"heard"}, {"de":"gesehen","en":"seen"} ] },
+            { "type": "type_translation", "prompt": "Ich habe gekocht.", "promptLang": "de", "answerLang": "en", "accepted": ["I cooked", "I have cooked"] },
+            { "type": "listen_type", "audioText": "Ich habe am Wochenende gearbeitet.", "accepted": ["Ich habe am Wochenende gearbeitet."], "translation": "I worked at the weekend." }
+          ]
+        },
+        {
+          "id": "a2-u01-s1-l2",
+          "order": 2,
+          "title": "Talking about yesterday",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Gestern habe ich Deutsch gelernt.", "promptLang": "de", "answerLang": "en", "correct": "Yesterday I studied German", "options": ["Yesterday I studied German", "Tomorrow I will study German", "Today I study German", "Yesterday I taught German"] },
+            { "type": "word_bank", "prompt": "Sie hat das Essen gekocht.", "promptLang": "de", "answerLang": "en", "answer": "She cooked the food", "bank": ["She", "cooked", "the", "food", "bought", "ate", "He"] },
+            { "type": "fill_blank", "sentence": "Wir haben einen Kuchen ___.", "correct": "gekauft", "options": ["gekauft", "gefahren", "gegangen"], "translation": "We bought a cake." },
+            { "type": "type_translation", "prompt": "Yesterday I watched a film.", "promptLang": "en", "answerLang": "de", "accepted": ["Gestern habe ich einen Film gesehen.", "Ich habe gestern einen Film gesehen."] },
+            { "type": "select_translation", "prompt": "Habt ihr Musik gehört?", "promptLang": "de", "answerLang": "en", "correct": "Did you listen to music?", "options": ["Did you listen to music?", "Do you listen to music?", "Will you listen to music?", "Did you make music?"] },
+            { "type": "match_pairs", "pairs": [ {"de":"das Wochenende","en":"weekend"}, {"de":"der Film","en":"film"}, {"de":"die Musik","en":"music"}, {"de":"gestern","en":"yesterday"}, {"de":"gekocht","en":"cooked"} ] },
+            { "type": "fill_blank", "sentence": "Ich habe viel ___.", "correct": "gearbeitet", "options": ["gearbeitet", "gefahren", "geblieben"], "translation": "I worked a lot." },
+            { "type": "listen_type", "audioText": "Ich habe gestern einen Kuchen gemacht.", "accepted": ["Ich habe gestern einen Kuchen gemacht."], "translation": "I made a cake yesterday." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u01-s2",
+      "order": 2,
+      "title": "Perfekt with sein",
+      "tip": "Verbs of *movement* and *change of state* form the Perfekt with **sein** instead of haben. For example: **Ich bin gegangen** (I went), **Wir sind gefahren** (we drove), **Er ist geblieben** (he stayed). Many of these have irregular participles ending in **-en**. Note the special cases **gewesen** (been) and **geworden** (became).",
+      "vocab": [
+        { "de": "gegangen", "en": "gone/went", "pos": "participle" },
+        { "de": "gefahren", "en": "driven/drove", "pos": "participle" },
+        { "de": "geflogen", "en": "flown/flew", "pos": "participle" },
+        { "de": "gekommen", "en": "come/came", "pos": "participle" },
+        { "de": "geblieben", "en": "stayed", "pos": "participle" },
+        { "de": "gewesen", "en": "been", "pos": "participle" },
+        { "de": "die Stadt", "en": "city", "pos": "noun", "gender": "die" },
+        { "de": "der Zug", "en": "train", "pos": "noun", "gender": "der" },
+        { "de": "das Haus", "en": "house", "pos": "noun", "gender": "das" },
+        { "de": "die Party", "en": "party", "pos": "noun", "gender": "die" },
+        { "de": "schwimmen", "en": "to swim", "pos": "verb" },
+        { "de": "aufgestanden", "en": "got up", "pos": "participle" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u01-s2-l1",
+          "order": 1,
+          "title": "Verbs of movement",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Wir sind nach Berlin gefahren.", "promptLang": "de", "answerLang": "en", "correct": "We drove to Berlin", "options": ["We drove to Berlin", "We fly to Berlin", "We walked to Berlin", "We will drive to Berlin"] },
+            { "type": "word_bank", "prompt": "Wir sind nach Berlin gefahren.", "promptLang": "de", "answerLang": "en", "answer": "We drove to Berlin", "bank": ["We", "drove", "to", "Berlin", "flew", "from"] },
+            { "type": "fill_blank", "sentence": "Ich ___ zu Hause geblieben.", "correct": "bin", "options": ["bin", "habe", "ist"], "translation": "I stayed at home." },
+            { "type": "select_translation", "prompt": "I flew to Spain.", "promptLang": "en", "answerLang": "de", "correct": "Ich bin nach Spanien geflogen.", "options": ["Ich bin nach Spanien geflogen.", "Ich habe nach Spanien geflogen.", "Ich fliege nach Spanien.", "Ich bin nach Spanien gefahren."] },
+            { "type": "fill_blank", "sentence": "Er ist in die Stadt ___.", "correct": "gegangen", "options": ["gegangen", "gemacht", "gehört"], "translation": "He went into the city." },
+            { "type": "match_pairs", "pairs": [ {"de":"gegangen","en":"went"}, {"de":"gefahren","en":"drove"}, {"de":"geflogen","en":"flew"}, {"de":"gekommen","en":"came"}, {"de":"geblieben","en":"stayed"} ] },
+            { "type": "type_translation", "prompt": "Sie ist mit dem Zug gefahren.", "promptLang": "de", "answerLang": "en", "accepted": ["She travelled by train", "She traveled by train", "She went by train", "She took the train"] },
+            { "type": "listen_type", "audioText": "Ich bin zu Hause geblieben.", "accepted": ["Ich bin zu Hause geblieben."], "translation": "I stayed at home." }
+          ]
+        },
+        {
+          "id": "a2-u01-s2-l2",
+          "order": 2,
+          "title": "My weekend",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Am Samstag bin ich auf eine Party gegangen.", "promptLang": "de", "answerLang": "en", "correct": "On Saturday I went to a party", "options": ["On Saturday I went to a party", "On Sunday I went to a party", "On Saturday I stayed home", "On Saturday I will go to a party"] },
+            { "type": "fill_blank", "sentence": "Wir ___ um acht Uhr aufgestanden.", "correct": "sind", "options": ["sind", "haben", "ist"], "translation": "We got up at eight o'clock." },
+            { "type": "word_bank", "prompt": "Ich bin im See geschwommen.", "promptLang": "de", "answerLang": "en", "answer": "I swam in the lake", "bank": ["I", "swam", "in", "the", "lake", "ran", "river"] },
+            { "type": "type_translation", "prompt": "Wo bist du gewesen?", "promptLang": "de", "answerLang": "en", "accepted": ["Where have you been?", "Where were you?"] },
+            { "type": "select_translation", "prompt": "We came home late.", "promptLang": "en", "answerLang": "de", "correct": "Wir sind spät nach Hause gekommen.", "options": ["Wir sind spät nach Hause gekommen.", "Wir haben spät nach Hause gekommen.", "Wir kommen spät nach Hause.", "Wir sind spät nach Hause gefahren."] },
+            { "type": "match_pairs", "pairs": [ {"de":"die Stadt","en":"city"}, {"de":"der Zug","en":"train"}, {"de":"das Haus","en":"house"}, {"de":"die Party","en":"party"}, {"de":"gewesen","en":"been"} ] },
+            { "type": "fill_blank", "sentence": "Das Wetter ist schön ___.", "correct": "gewesen", "options": ["gewesen", "geblieben", "gekommen"], "translation": "The weather was nice." },
+            { "type": "listen_type", "audioText": "Am Wochenende bin ich nach Hamburg gefahren.", "accepted": ["Am Wochenende bin ich nach Hamburg gefahren."], "translation": "At the weekend I went to Hamburg." }
+          ]
+        }
+      ]
+    }
+  ]
+}

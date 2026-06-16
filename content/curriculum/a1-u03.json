@@ -1,0 +1,122 @@
+{
+  "id": "a1-u03",
+  "level": "A1",
+  "order": 3,
+  "title": "Zahlen und Alter",
+  "subtitle": "Numbers and Age",
+  "description": "Count from 0 to 100, talk about your age and phone number, and learn the important verb \"haben\" (to have).",
+  "color": "#FF9600",
+  "icon": "🔢",
+  "skills": [
+    {
+      "id": "a1-u03-s1",
+      "order": 1,
+      "title": "Numbers 0–100",
+      "tip": "In German, two-digit numbers are said \"backwards\": **einundzwanzig** is literally \"one-and-twenty\" (21). The word **und** (and) connects the ones to the tens. The tens are *zwanzig* (20), *dreißig* (30), *vierzig* (40), and so on.",
+      "vocab": [
+        { "de": "null", "en": "zero", "pos": "number" },
+        { "de": "eins", "en": "one", "pos": "number" },
+        { "de": "zwei", "en": "two", "pos": "number" },
+        { "de": "drei", "en": "three", "pos": "number" },
+        { "de": "vier", "en": "four", "pos": "number" },
+        { "de": "fünf", "en": "five", "pos": "number" },
+        { "de": "sechs", "en": "six", "pos": "number" },
+        { "de": "sieben", "en": "seven", "pos": "number" },
+        { "de": "acht", "en": "eight", "pos": "number" },
+        { "de": "neun", "en": "nine", "pos": "number" },
+        { "de": "zehn", "en": "ten", "pos": "number" },
+        { "de": "zwanzig", "en": "twenty", "pos": "number" },
+        { "de": "dreißig", "en": "thirty", "pos": "number" },
+        { "de": "hundert", "en": "hundred", "pos": "number" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u03-s1-l1",
+          "order": 1,
+          "title": "Zero to ten",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "null", "en": "zero"}, {"de": "eins", "en": "one"}, {"de": "zwei", "en": "two"}, {"de": "drei", "en": "three"}, {"de": "vier", "en": "four"} ] },
+            { "type": "select_translation", "prompt": "fünf", "promptLang": "de", "answerLang": "en", "correct": "five", "options": ["five", "four", "six", "nine"] },
+            { "type": "select_translation", "prompt": "sieben", "promptLang": "de", "answerLang": "en", "correct": "seven", "options": ["seven", "six", "eight", "nine"] },
+            { "type": "listen_type", "audioText": "drei", "accepted": ["drei"], "translation": "three" },
+            { "type": "listen_type", "audioText": "acht", "accepted": ["acht"], "translation": "eight" },
+            { "type": "type_translation", "prompt": "zehn", "promptLang": "de", "answerLang": "en", "accepted": ["ten", "10"] },
+            { "type": "select_translation", "prompt": "six", "promptLang": "en", "answerLang": "de", "correct": "sechs", "options": ["sechs", "sieben", "fünf", "acht"] },
+            { "type": "fill_blank", "sentence": "Eins, zwei, ___, vier.", "correct": "drei", "options": ["drei", "fünf", "zwei"], "translation": "One, two, three, four." }
+          ]
+        },
+        {
+          "id": "a1-u03-s1-l2",
+          "order": 2,
+          "title": "Bigger numbers",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "zehn", "en": "ten"}, {"de": "zwanzig", "en": "twenty"}, {"de": "dreißig", "en": "thirty"}, {"de": "hundert", "en": "hundred"}, {"de": "null", "en": "zero"} ] },
+            { "type": "select_translation", "prompt": "zwanzig", "promptLang": "de", "answerLang": "en", "correct": "twenty", "options": ["twenty", "twelve", "thirty", "two"] },
+            { "type": "fill_blank", "sentence": "Zehn, ___, dreißig.", "correct": "zwanzig", "options": ["zwanzig", "hundert", "vier"], "translation": "Ten, twenty, thirty." },
+            { "type": "type_translation", "prompt": "hundert", "promptLang": "de", "answerLang": "en", "accepted": ["hundred", "one hundred", "a hundred", "100"] },
+            { "type": "listen_type", "audioText": "dreißig", "accepted": ["dreißig", "dreissig"], "translation": "thirty" },
+            { "type": "word_bank", "prompt": "Ich zähle bis hundert.", "promptLang": "de", "answerLang": "en", "answer": "I count to a hundred", "bank": ["I", "count", "to", "a", "hundred", "ten"] },
+            { "type": "select_translation", "prompt": "thirty", "promptLang": "en", "answerLang": "de", "correct": "dreißig", "options": ["dreißig", "zwanzig", "drei", "zehn"] },
+            { "type": "fill_blank", "sentence": "Einundzwanzig ist ___ und zwanzig.", "correct": "eins", "options": ["eins", "zwei", "zehn"], "translation": "Twenty-one is one and twenty." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-s2",
+      "order": 2,
+      "title": "Age & haben",
+      "tip": "Unlike English, German says your age with **sein**: *Ich bin 30 Jahre alt* (\"I am 30 years old\"). But the verb **haben** (to have) is everywhere too, and it's irregular: **ich habe**, **du hast**, **er/sie/es hat**, **wir haben**. Notice how *du* and *er* drop the *b*.",
+      "vocab": [
+        { "de": "haben", "en": "to have", "pos": "verb" },
+        { "de": "ich habe", "en": "I have", "pos": "phrase" },
+        { "de": "du hast", "en": "you have", "pos": "phrase" },
+        { "de": "er hat", "en": "he has", "pos": "phrase" },
+        { "de": "das Jahr", "en": "year", "pos": "noun", "gender": "das" },
+        { "de": "alt", "en": "old", "pos": "adjective" },
+        { "de": "Wie alt bist du?", "en": "How old are you?", "pos": "phrase" },
+        { "de": "die Telefonnummer", "en": "phone number", "pos": "noun", "gender": "die" },
+        { "de": "die Nummer", "en": "number", "pos": "noun", "gender": "die" },
+        { "de": "das Handy", "en": "cell phone", "pos": "noun", "gender": "das" },
+        { "de": "die Adresse", "en": "address", "pos": "noun", "gender": "die" },
+        { "de": "der Geburtstag", "en": "birthday", "pos": "noun", "gender": "der" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u03-s2-l1",
+          "order": 1,
+          "title": "I have",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ ein Handy.", "correct": "habe", "options": ["habe", "hast", "hat"], "translation": "I have a cell phone." },
+            { "type": "fill_blank", "sentence": "Du ___ einen Freund.", "correct": "hast", "options": ["hast", "habe", "hat"], "translation": "You have a friend." },
+            { "type": "match_pairs", "pairs": [ {"de": "ich habe", "en": "I have"}, {"de": "du hast", "en": "you have"}, {"de": "er hat", "en": "he has"}, {"de": "das Handy", "en": "cell phone"}, {"de": "das Jahr", "en": "year"} ] },
+            { "type": "select_translation", "prompt": "haben", "promptLang": "de", "answerLang": "en", "correct": "to have", "options": ["to have", "to be", "to come", "to live"] },
+            { "type": "listen_type", "audioText": "Ich habe ein Handy", "accepted": ["Ich habe ein Handy"], "translation": "I have a cell phone" },
+            { "type": "word_bank", "prompt": "Er hat ein Handy.", "promptLang": "de", "answerLang": "en", "answer": "He has a cell phone", "bank": ["He", "has", "a", "cell", "phone", "have"] },
+            { "type": "type_translation", "prompt": "ich habe", "promptLang": "de", "answerLang": "en", "accepted": ["I have", "i've"] },
+            { "type": "select_translation", "prompt": "you have", "promptLang": "en", "answerLang": "de", "correct": "du hast", "options": ["du hast", "ich habe", "er hat", "wir haben"] }
+          ]
+        },
+        {
+          "id": "a1-u03-s2-l2",
+          "order": 2,
+          "title": "How old are you?",
+          "xp": 10,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Wie alt bist du?", "promptLang": "de", "answerLang": "en", "correct": "How old are you?", "options": ["How old are you?", "What's your name?", "Where are you from?", "How are you?"] },
+            { "type": "fill_blank", "sentence": "Ich bin zwanzig ___ alt.", "correct": "Jahre", "options": ["Jahre", "alt", "Nummer"], "translation": "I am twenty years old." },
+            { "type": "match_pairs", "pairs": [ {"de": "alt", "en": "old"}, {"de": "das Jahr", "en": "year"}, {"de": "die Telefonnummer", "en": "phone number"}, {"de": "der Geburtstag", "en": "birthday"}, {"de": "die Adresse", "en": "address"} ] },
+            { "type": "listen_type", "audioText": "Wie alt bist du?", "accepted": ["Wie alt bist du?", "Wie alt bist du"], "translation": "How old are you?" },
+            { "type": "word_bank", "prompt": "Ich bin dreißig Jahre alt.", "promptLang": "de", "answerLang": "en", "answer": "I am thirty years old", "bank": ["I", "am", "thirty", "years", "old", "have"] },
+            { "type": "type_translation", "prompt": "die Telefonnummer", "promptLang": "de", "answerLang": "en", "accepted": ["phone number", "telephone number", "the phone number"] },
+            { "type": "select_translation", "prompt": "birthday", "promptLang": "en", "answerLang": "de", "correct": "der Geburtstag", "options": ["der Geburtstag", "das Jahr", "die Adresse", "die Nummer"] },
+            { "type": "fill_blank", "sentence": "Wie ist deine ___?", "correct": "Telefonnummer", "options": ["Telefonnummer", "alt", "Jahre"], "translation": "What is your phone number?" }
+          ]
+        }
+      ]
+    }
+  ]
+}

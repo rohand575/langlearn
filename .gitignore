@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+dist-electron/
+build/
+out/
+release/
+
+# Database
+*.db
+*.db-journal
+server/prisma/*.db
+
+# Cached TTS audio
+server/.cache/
+
+# Env / secrets
+.env
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

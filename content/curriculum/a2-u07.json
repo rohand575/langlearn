@@ -1,0 +1,122 @@
+{
+  "id": "a2-u07",
+  "level": "A2",
+  "order": 7,
+  "title": "Wetter & Zukunft",
+  "subtitle": "Weather & The Future",
+  "description": "Talk about future plans with werden, describe weather and seasons, and use the Präteritum of common verbs.",
+  "color": "#1CB0F6",
+  "icon": "🌦️",
+  "skills": [
+    {
+      "id": "a2-u07-s1",
+      "order": 1,
+      "title": "Die Zukunft",
+      "tip": "To talk about the future, use **werden** + infinitive at the end: *Ich **werde** morgen Deutsch **lernen***. The forms are **ich werde, du wirst, er/sie wird, wir werden, ihr werdet, sie werden**. In everyday German you can also just use the present tense with a time word: *Morgen lerne ich Deutsch*.",
+      "vocab": [
+        { "de": "werden", "en": "will / to become", "pos": "verb" },
+        { "de": "der Plan", "en": "plan", "pos": "noun", "gender": "der" },
+        { "de": "die Zukunft", "en": "future", "pos": "noun", "gender": "die" },
+        { "de": "morgen", "en": "tomorrow", "pos": "adverb" },
+        { "de": "nächste Woche", "en": "next week", "pos": "phrase" },
+        { "de": "der Urlaub", "en": "vacation", "pos": "noun", "gender": "der" },
+        { "de": "die Reise", "en": "trip", "pos": "noun", "gender": "die" },
+        { "de": "umziehen", "en": "to move (house)", "pos": "verb" },
+        { "de": "studieren", "en": "to study", "pos": "verb" },
+        { "de": "heiraten", "en": "to marry", "pos": "verb" },
+        { "de": "die Prüfung", "en": "exam", "pos": "noun", "gender": "die" },
+        { "de": "bald", "en": "soon", "pos": "adverb" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u07-s1-l1",
+          "order": 1,
+          "title": "Pläne mit werden",
+          "xp": 15,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ nächste Woche nach Berlin fahren.", "correct": "werde", "options": ["werde", "wirst", "wird"], "translation": "I will travel to Berlin next week." },
+            { "type": "select_translation", "prompt": "Wir werden im Sommer nach Italien reisen.", "promptLang": "de", "answerLang": "en", "correct": "We will travel to Italy in the summer", "options": ["We will travel to Italy in the summer", "We traveled to Italy in the summer", "We want to travel to Italy", "We are in Italy in the summer"] },
+            { "type": "match_pairs", "pairs": [ {"de": "der Plan", "en": "plan"}, {"de": "die Zukunft", "en": "future"}, {"de": "der Urlaub", "en": "vacation"}, {"de": "die Reise", "en": "trip"}, {"de": "die Prüfung", "en": "exam"} ] },
+            { "type": "listen_type", "audioText": "Ich werde morgen für die Prüfung lernen.", "accepted": ["Ich werde morgen für die Prüfung lernen."], "translation": "I will study for the exam tomorrow." },
+            { "type": "word_bank", "prompt": "Sie wird nächstes Jahr in Berlin studieren.", "promptLang": "de", "answerLang": "en", "answer": "She will study in Berlin next year", "bank": ["She", "will", "study", "in", "Berlin", "next", "year", "work", "live"] },
+            { "type": "type_translation", "prompt": "Was wirst du am Wochenende machen?", "promptLang": "de", "answerLang": "en", "accepted": ["What will you do on the weekend?", "What will you do at the weekend?", "What are you going to do on the weekend?"] },
+            { "type": "select_translation", "prompt": "tomorrow", "promptLang": "en", "answerLang": "de", "correct": "morgen", "options": ["morgen", "bald", "gestern", "heute"] },
+            { "type": "fill_blank", "sentence": "Nächsten Monat ___ wir in eine neue Wohnung umziehen.", "correct": "werden", "options": ["werden", "werde", "wirst"], "translation": "Next month we will move into a new apartment." }
+          ]
+        },
+        {
+          "id": "a2-u07-s1-l2",
+          "order": 2,
+          "title": "Große Pläne",
+          "xp": 15,
+          "exercises": [
+            { "type": "type_translation", "prompt": "Ich werde bald heiraten.", "promptLang": "de", "answerLang": "en", "accepted": ["I will marry soon", "I am going to get married soon", "I will get married soon"] },
+            { "type": "select_translation", "prompt": "Er wird im August Urlaub machen.", "promptLang": "de", "answerLang": "en", "correct": "He will take a vacation in August", "options": ["He will take a vacation in August", "He took a vacation in August", "He works in August", "He wants a vacation in August"] },
+            { "type": "match_pairs", "pairs": [ {"de": "werden", "en": "to become"}, {"de": "umziehen", "en": "to move"}, {"de": "studieren", "en": "to study"}, {"de": "heiraten", "en": "to marry"}, {"de": "bald", "en": "soon"} ] },
+            { "type": "listen_type", "audioText": "Nächstes Jahr werden wir ein Haus kaufen.", "accepted": ["Nächstes Jahr werden wir ein Haus kaufen."], "translation": "Next year we will buy a house." },
+            { "type": "fill_blank", "sentence": "Meine Schwester ___ nächstes Jahr Medizin studieren.", "correct": "wird", "options": ["wird", "werde", "werden"], "translation": "My sister will study medicine next year." },
+            { "type": "word_bank", "prompt": "Wir werden im Urlaub viel Spaß haben.", "promptLang": "de", "answerLang": "en", "answer": "We will have a lot of fun on vacation", "bank": ["We", "will", "have", "a", "lot", "of", "fun", "on", "vacation", "work"] },
+            { "type": "type_translation", "prompt": "I will study German next week.", "promptLang": "en", "answerLang": "de", "accepted": ["Ich werde nächste Woche Deutsch lernen.", "Ich werde nächste Woche Deutsch lernen", "Nächste Woche werde ich Deutsch lernen."] },
+            { "type": "select_translation", "prompt": "trip", "promptLang": "en", "answerLang": "de", "correct": "die Reise", "options": ["die Reise", "der Urlaub", "der Plan", "die Prüfung"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u07-s2",
+      "order": 2,
+      "title": "Wetter & Vergangenheit",
+      "tip": "For the weather, use **es**: *Es regnet*, *Es schneit*, *Es ist sonnig*. To talk about the past, German often uses the **Präteritum** of common verbs: **sein → war** (*was*), **haben → hatte** (*had*), and **es gibt → es gab** (*there was*). Example: *Gestern **war** das Wetter schön*.",
+      "vocab": [
+        { "de": "das Wetter", "en": "weather", "pos": "noun", "gender": "das" },
+        { "de": "der Sommer", "en": "summer", "pos": "noun", "gender": "der" },
+        { "de": "der Winter", "en": "winter", "pos": "noun", "gender": "der" },
+        { "de": "der Regen", "en": "rain", "pos": "noun", "gender": "der" },
+        { "de": "der Schnee", "en": "snow", "pos": "noun", "gender": "der" },
+        { "de": "die Sonne", "en": "sun", "pos": "noun", "gender": "die" },
+        { "de": "regnen", "en": "to rain", "pos": "verb" },
+        { "de": "schneien", "en": "to snow", "pos": "verb" },
+        { "de": "war", "en": "was", "pos": "verb" },
+        { "de": "hatte", "en": "had", "pos": "verb" },
+        { "de": "es gab", "en": "there was", "pos": "phrase" },
+        { "de": "kalt", "en": "cold", "pos": "adjective" },
+        { "de": "warm", "en": "warm", "pos": "adjective" },
+        { "de": "sonnig", "en": "sunny", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u07-s2-l1",
+          "order": 1,
+          "title": "Wie ist das Wetter?",
+          "xp": 15,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "der Sommer", "en": "summer"}, {"de": "der Winter", "en": "winter"}, {"de": "der Regen", "en": "rain"}, {"de": "der Schnee", "en": "snow"}, {"de": "die Sonne", "en": "sun"} ] },
+            { "type": "select_translation", "prompt": "Im Winter ist es oft sehr kalt.", "promptLang": "de", "answerLang": "en", "correct": "In winter it is often very cold", "options": ["In winter it is often very cold", "In summer it is often very cold", "In winter it is often very warm", "In winter it rains a lot"] },
+            { "type": "fill_blank", "sentence": "Heute ist es ___ und warm.", "correct": "sonnig", "options": ["sonnig", "kalt", "Regen"], "translation": "Today it is sunny and warm." },
+            { "type": "listen_type", "audioText": "Im Sommer scheint die Sonne oft.", "accepted": ["Im Sommer scheint die Sonne oft."], "translation": "In summer the sun often shines." },
+            { "type": "word_bank", "prompt": "Morgen wird es regnen.", "promptLang": "de", "answerLang": "en", "answer": "Tomorrow it will rain", "bank": ["Tomorrow", "it", "will", "rain", "snow", "today", "be"] },
+            { "type": "type_translation", "prompt": "Es schneit im Winter.", "promptLang": "de", "answerLang": "en", "accepted": ["It snows in winter", "It snows in the winter", "In winter it snows"] },
+            { "type": "select_translation", "prompt": "warm", "promptLang": "en", "answerLang": "de", "correct": "warm", "options": ["warm", "kalt", "sonnig", "Schnee"] },
+            { "type": "fill_blank", "sentence": "Es ___ heute den ganzen Tag.", "correct": "regnet", "options": ["regnet", "schneit", "scheint"], "translation": "It is raining all day today." }
+          ]
+        },
+        {
+          "id": "a2-u07-s2-l2",
+          "order": 2,
+          "title": "Das Wetter gestern",
+          "xp": 15,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Gestern ___ das Wetter sehr schön.", "correct": "war", "options": ["war", "hatte", "ist"], "translation": "Yesterday the weather was very nice." },
+            { "type": "select_translation", "prompt": "Im Sommer hatten wir viel Sonne.", "promptLang": "de", "answerLang": "en", "correct": "In summer we had a lot of sun", "options": ["In summer we had a lot of sun", "In summer we have a lot of sun", "In winter we had a lot of snow", "In summer we had a lot of rain"] },
+            { "type": "match_pairs", "pairs": [ {"de": "war", "en": "was"}, {"de": "hatte", "en": "had"}, {"de": "es gab", "en": "there was"}, {"de": "kalt", "en": "cold"}, {"de": "sonnig", "en": "sunny"} ] },
+            { "type": "listen_type", "audioText": "Gestern gab es viel Schnee.", "accepted": ["Gestern gab es viel Schnee."], "translation": "Yesterday there was a lot of snow." },
+            { "type": "word_bank", "prompt": "Letzten Winter war es sehr kalt.", "promptLang": "de", "answerLang": "en", "answer": "Last winter it was very cold", "bank": ["Last", "winter", "it", "was", "very", "cold", "warm", "summer"] },
+            { "type": "type_translation", "prompt": "Yesterday it was cold.", "promptLang": "en", "answerLang": "de", "accepted": ["Gestern war es kalt.", "Gestern war es kalt", "Es war gestern kalt."] },
+            { "type": "fill_blank", "sentence": "Im Urlaub ___ wir schönes Wetter.", "correct": "hatten", "options": ["hatten", "waren", "gaben"], "translation": "On vacation we had nice weather." },
+            { "type": "type_translation", "prompt": "Es gab gestern viel Regen.", "promptLang": "de", "answerLang": "en", "accepted": ["There was a lot of rain yesterday", "Yesterday there was a lot of rain", "There was much rain yesterday"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

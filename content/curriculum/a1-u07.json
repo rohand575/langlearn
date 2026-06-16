@@ -1,0 +1,120 @@
+{
+  "id": "a1-u07",
+  "level": "A1",
+  "order": 7,
+  "title": "Einkaufen",
+  "subtitle": "Shopping",
+  "description": "Go shopping in German, learn the accusative case, say what you don't have with kein, and use the modal verbs möchten and können.",
+  "color": "#FFC800",
+  "icon": "🛒",
+  "skills": [
+    {
+      "id": "a1-u07-s1",
+      "order": 1,
+      "title": "Shopping & accusative",
+      "tip": "When a noun is the direct object, masculine articles change in the accusative: **der** becomes **den**, and **ein** becomes **einen**. *Der Apfel* is the subject, but *Ich kaufe **einen** Apfel*. **Die** and **das** stay the same.",
+      "vocab": [
+        { "de": "kaufen", "en": "to buy", "pos": "verb" },
+        { "de": "brauchen", "en": "to need", "pos": "verb" },
+        { "de": "bezahlen", "en": "to pay", "pos": "verb" },
+        { "de": "der Supermarkt", "en": "supermarket", "pos": "noun", "gender": "der" },
+        { "de": "das Geld", "en": "money", "pos": "noun", "gender": "das" },
+        { "de": "der Euro", "en": "euro", "pos": "noun", "gender": "der" },
+        { "de": "der Preis", "en": "price", "pos": "noun", "gender": "der" },
+        { "de": "billig", "en": "cheap", "pos": "adjective" },
+        { "de": "teuer", "en": "expensive", "pos": "adjective" },
+        { "de": "einen", "en": "a / an (masc. acc.)", "pos": "article" },
+        { "de": "eine", "en": "a / an (fem.)", "pos": "article" },
+        { "de": "ein", "en": "a / an (neut.)", "pos": "article" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u07-s1-l1",
+          "order": 1,
+          "title": "At the supermarket",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "kaufen", "en": "to buy"}, {"de": "brauchen", "en": "to need"}, {"de": "bezahlen", "en": "to pay"}, {"de": "der Supermarkt", "en": "supermarket"}, {"de": "das Geld", "en": "money"} ] },
+            { "type": "select_translation", "prompt": "kaufen", "promptLang": "de", "answerLang": "en", "correct": "to buy", "options": ["to buy", "to need", "to pay", "to sell"] },
+            { "type": "fill_blank", "sentence": "Ich kaufe ___ Apfel.", "correct": "einen", "options": ["einen", "ein", "eine"], "translation": "I buy an apple." },
+            { "type": "fill_blank", "sentence": "Ich brauche ___ Banane.", "correct": "eine", "options": ["eine", "einen", "ein"], "translation": "I need a banana." },
+            { "type": "listen_type", "audioText": "Ich kaufe einen Apfel", "accepted": ["Ich kaufe einen Apfel"], "translation": "I buy an apple" },
+            { "type": "word_bank", "prompt": "Ich brauche Geld.", "promptLang": "de", "answerLang": "en", "answer": "I need money", "bank": ["I", "need", "money", "buy", "pay", "the"] },
+            { "type": "type_translation", "prompt": "der Supermarkt", "promptLang": "de", "answerLang": "en", "accepted": ["supermarket", "the supermarket"] },
+            { "type": "select_translation", "prompt": "money", "promptLang": "en", "answerLang": "de", "correct": "das Geld", "options": ["das Geld", "der Euro", "der Preis", "der Supermarkt"] }
+          ]
+        },
+        {
+          "id": "a1-u07-s1-l2",
+          "order": 2,
+          "title": "Prices",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "der Euro", "en": "euro"}, {"de": "der Preis", "en": "price"}, {"de": "billig", "en": "cheap"}, {"de": "teuer", "en": "expensive"}, {"de": "bezahlen", "en": "to pay"} ] },
+            { "type": "select_translation", "prompt": "teuer", "promptLang": "de", "answerLang": "en", "correct": "expensive", "options": ["expensive", "cheap", "free", "big"] },
+            { "type": "fill_blank", "sentence": "Der Apfel kostet einen ___.", "correct": "Euro", "options": ["Euro", "Preis", "Geld"], "translation": "The apple costs one euro." },
+            { "type": "listen_type", "audioText": "Das ist sehr teuer", "accepted": ["Das ist sehr teuer"], "translation": "That is very expensive" },
+            { "type": "word_bank", "prompt": "Der Käse ist billig.", "promptLang": "de", "answerLang": "en", "answer": "The cheese is cheap", "bank": ["The", "cheese", "is", "cheap", "expensive", "bread"] },
+            { "type": "type_translation", "prompt": "billig", "promptLang": "de", "answerLang": "en", "accepted": ["cheap", "inexpensive"] },
+            { "type": "select_translation", "prompt": "to pay", "promptLang": "en", "answerLang": "de", "correct": "bezahlen", "options": ["bezahlen", "kaufen", "brauchen", "kosten"] },
+            { "type": "fill_blank", "sentence": "Ich ___ mit Karte.", "correct": "bezahle", "options": ["bezahle", "bezahlst", "bezahlen"], "translation": "I pay by card." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u07-s2",
+      "order": 2,
+      "title": "Kein & modal verbs",
+      "tip": "To negate a noun, use **kein** (no/not a): *Ich habe **kein** Geld* (I have no money). Add **-e** for feminine and plural: *keine Zeit*. Modal verbs are useful too: **ich möchte** (I would like) and **ich kann** (I can).",
+      "vocab": [
+        { "de": "kein", "en": "no / not a (m/n)", "pos": "article" },
+        { "de": "keine", "en": "no / not a (f/pl)", "pos": "article" },
+        { "de": "möchten", "en": "would like", "pos": "verb" },
+        { "de": "ich möchte", "en": "I would like", "pos": "phrase" },
+        { "de": "können", "en": "can / to be able to", "pos": "verb" },
+        { "de": "ich kann", "en": "I can", "pos": "phrase" },
+        { "de": "du kannst", "en": "you can", "pos": "phrase" },
+        { "de": "helfen", "en": "to help", "pos": "verb" },
+        { "de": "die Tüte", "en": "bag", "pos": "noun", "gender": "die" },
+        { "de": "die Kasse", "en": "checkout / till", "pos": "noun", "gender": "die" },
+        { "de": "noch", "en": "still / more", "pos": "adverb" },
+        { "de": "zusammen", "en": "together", "pos": "adverb" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u07-s2-l1",
+          "order": 1,
+          "title": "Saying no",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich habe ___ Geld.", "correct": "kein", "options": ["kein", "keine", "nicht"], "translation": "I have no money." },
+            { "type": "fill_blank", "sentence": "Ich habe ___ Zeit.", "correct": "keine", "options": ["keine", "kein", "nein"], "translation": "I have no time." },
+            { "type": "match_pairs", "pairs": [ {"de": "kein", "en": "no / not a"}, {"de": "die Tüte", "en": "bag"}, {"de": "die Kasse", "en": "checkout"}, {"de": "noch", "en": "still"}, {"de": "zusammen", "en": "together"} ] },
+            { "type": "select_translation", "prompt": "Ich habe kein Geld.", "promptLang": "de", "answerLang": "en", "correct": "I have no money.", "options": ["I have no money.", "I have money.", "I need money.", "I want money."] },
+            { "type": "listen_type", "audioText": "Ich habe keine Zeit", "accepted": ["Ich habe keine Zeit"], "translation": "I have no time" },
+            { "type": "word_bank", "prompt": "Ich brauche keine Tüte.", "promptLang": "de", "answerLang": "en", "answer": "I do not need a bag", "bank": ["I", "do", "not", "need", "a", "bag", "want"] },
+            { "type": "type_translation", "prompt": "die Kasse", "promptLang": "de", "answerLang": "en", "accepted": ["checkout", "till", "cash register", "the checkout"] },
+            { "type": "select_translation", "prompt": "together", "promptLang": "en", "answerLang": "de", "correct": "zusammen", "options": ["zusammen", "noch", "kein", "teuer"] }
+          ]
+        },
+        {
+          "id": "a1-u07-s2-l2",
+          "order": 2,
+          "title": "I would like, I can",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ einen Kaffee.", "correct": "möchte", "options": ["möchte", "möchtest", "kann"], "translation": "I would like a coffee." },
+            { "type": "fill_blank", "sentence": "___ Sie mir helfen?", "correct": "Können", "options": ["Können", "Kann", "Möchte"], "translation": "Can you help me?" },
+            { "type": "match_pairs", "pairs": [ {"de": "möchten", "en": "would like"}, {"de": "können", "en": "can"}, {"de": "helfen", "en": "to help"}, {"de": "ich kann", "en": "I can"}, {"de": "ich möchte", "en": "I would like"} ] },
+            { "type": "select_translation", "prompt": "Ich möchte einen Tee.", "promptLang": "de", "answerLang": "en", "correct": "I would like a tea.", "options": ["I would like a tea.", "I have a tea.", "I drink a tea.", "I can drink tea."] },
+            { "type": "listen_type", "audioText": "Ich möchte einen Kaffee", "accepted": ["Ich möchte einen Kaffee"], "translation": "I would like a coffee" },
+            { "type": "word_bank", "prompt": "Können Sie mir helfen?", "promptLang": "de", "answerLang": "en", "answer": "Can you help me", "bank": ["Can", "you", "help", "me", "I", "would"] },
+            { "type": "type_translation", "prompt": "helfen", "promptLang": "de", "answerLang": "en", "accepted": ["to help", "help"] },
+            { "type": "select_translation", "prompt": "I would like", "promptLang": "en", "answerLang": "de", "correct": "ich möchte", "options": ["ich möchte", "ich kann", "ich habe", "ich mag"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

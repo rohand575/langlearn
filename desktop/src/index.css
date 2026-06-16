@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400..900;1,400..700&family=Baloo+2:wght@500..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 247 248 252;
+  --surface: 255 255 255;
+  --surface-2: 244 246 251;
+  --line: 228 230 240;
+  --ink: 26 28 46;
+  --muted: 90 95 120;
+  --subtle: 140 145 168;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 13 15 26;
+  --surface: 22 25 42;
+  --surface-2: 30 34 56;
+  --line: 42 46 72;
+  --ink: 233 235 247;
+  --muted: 156 162 192;
+  --subtle: 108 114 144;
+  color-scheme: dark;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', system-ui, sans-serif;
+  background: rgb(var(--bg));
+  color: rgb(var(--ink));
+  overflow: hidden;
+  user-select: none;
+}
+
+::selection {
+  background: rgb(97 87 255 / 0.25);
+}
+
+/* Scrollbars */
+.scroll-area {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--line)) transparent;
+}
+.scroll-area::-webkit-scrollbar {
+  width: 10px;
+}
+.scroll-area::-webkit-scrollbar-thumb {
+  background: rgb(var(--line));
+  border-radius: 9999px;
+  border: 3px solid rgb(var(--bg));
+}
+.scroll-area::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--subtle));
+}
+
+@layer components {
+  /* The signature 3D pressable button */
+  .btn-3d {
+    @apply relative inline-flex select-none items-center justify-center gap-2 rounded-2xl font-extrabold uppercase tracking-wide transition-all duration-100 active:translate-y-[3px];
+    border-bottom-width: 4px;
+  }
+  .btn-3d:active {
+    border-bottom-width: 1px;
+  }
+  .btn-3d:disabled {
+    @apply cursor-not-allowed opacity-50 active:translate-y-0;
+    border-bottom-width: 4px;
+  }
+
+  .input-field {
+    @apply w-full rounded-2xl border-2 border-line bg-surface2 px-4 py-3 text-ink outline-none transition-colors placeholder:text-subtle focus:border-brand;
+  }
+
+  .card {
+    @apply rounded-3xl border border-line bg-surface shadow-card;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Confetti canvas should never block clicks */
+canvas.confetti {
+  pointer-events: none;
+}

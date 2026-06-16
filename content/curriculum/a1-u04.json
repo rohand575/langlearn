@@ -1,0 +1,122 @@
+{
+  "id": "a1-u04",
+  "level": "A1",
+  "order": 4,
+  "title": "Meine Familie",
+  "subtitle": "My Family",
+  "description": "Introduce your family members and learn the possessive words mein, dein, sein, and ihr.",
+  "color": "#CE82FF",
+  "icon": "👨‍👩‍👧",
+  "skills": [
+    {
+      "id": "a1-u04-s1",
+      "order": 1,
+      "title": "Family members",
+      "tip": "German family nouns each have a gender: **der Vater** (father) and **der Bruder** (brother) are masculine, while **die Mutter** (mother) and **die Schwester** (sister) are feminine. The child word **das Kind** is neuter. Always learn the article *with* the noun.",
+      "vocab": [
+        { "de": "die Familie", "en": "family", "pos": "noun", "gender": "die" },
+        { "de": "die Mutter", "en": "mother", "pos": "noun", "gender": "die" },
+        { "de": "der Vater", "en": "father", "pos": "noun", "gender": "der" },
+        { "de": "die Eltern", "en": "parents", "pos": "noun", "gender": "die" },
+        { "de": "der Bruder", "en": "brother", "pos": "noun", "gender": "der" },
+        { "de": "die Schwester", "en": "sister", "pos": "noun", "gender": "die" },
+        { "de": "das Kind", "en": "child", "pos": "noun", "gender": "das" },
+        { "de": "der Sohn", "en": "son", "pos": "noun", "gender": "der" },
+        { "de": "die Tochter", "en": "daughter", "pos": "noun", "gender": "die" },
+        { "de": "die Oma", "en": "grandma", "pos": "noun", "gender": "die" },
+        { "de": "der Opa", "en": "grandpa", "pos": "noun", "gender": "der" },
+        { "de": "die Frau", "en": "woman / wife", "pos": "noun", "gender": "die" },
+        { "de": "der Mann", "en": "man / husband", "pos": "noun", "gender": "der" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u04-s1-l1",
+          "order": 1,
+          "title": "Mother and father",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "die Mutter", "en": "mother"}, {"de": "der Vater", "en": "father"}, {"de": "der Bruder", "en": "brother"}, {"de": "die Schwester", "en": "sister"}, {"de": "das Kind", "en": "child"} ] },
+            { "type": "select_translation", "prompt": "die Mutter", "promptLang": "de", "answerLang": "en", "correct": "mother", "options": ["mother", "father", "sister", "daughter"] },
+            { "type": "select_translation", "prompt": "der Bruder", "promptLang": "de", "answerLang": "en", "correct": "brother", "options": ["brother", "sister", "son", "father"] },
+            { "type": "fill_blank", "sentence": "Das ist ___ Vater.", "correct": "der", "options": ["der", "die", "das"], "translation": "That is the father." },
+            { "type": "listen_type", "audioText": "Das ist meine Mutter", "accepted": ["Das ist meine Mutter"], "translation": "That is my mother" },
+            { "type": "word_bank", "prompt": "Mein Vater heißt Klaus.", "promptLang": "de", "answerLang": "en", "answer": "My father is called Klaus", "bank": ["My", "father", "is", "called", "Klaus", "mother", "name"] },
+            { "type": "type_translation", "prompt": "die Schwester", "promptLang": "de", "answerLang": "en", "accepted": ["sister", "the sister"] },
+            { "type": "select_translation", "prompt": "child", "promptLang": "en", "answerLang": "de", "correct": "das Kind", "options": ["das Kind", "der Sohn", "die Tochter", "der Bruder"] }
+          ]
+        },
+        {
+          "id": "a1-u04-s1-l2",
+          "order": 2,
+          "title": "More family",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "der Sohn", "en": "son"}, {"de": "die Tochter", "en": "daughter"}, {"de": "die Oma", "en": "grandma"}, {"de": "der Opa", "en": "grandpa"}, {"de": "die Eltern", "en": "parents"} ] },
+            { "type": "select_translation", "prompt": "die Tochter", "promptLang": "de", "answerLang": "en", "correct": "daughter", "options": ["daughter", "son", "sister", "mother"] },
+            { "type": "fill_blank", "sentence": "Meine ___ ist sehr alt.", "correct": "Oma", "options": ["Oma", "Opa", "Sohn"], "translation": "My grandma is very old." },
+            { "type": "listen_type", "audioText": "Meine Familie ist groß", "accepted": ["Meine Familie ist groß", "Meine Familie ist gross"], "translation": "My family is big" },
+            { "type": "word_bank", "prompt": "Das sind meine Eltern.", "promptLang": "de", "answerLang": "en", "answer": "Those are my parents", "bank": ["Those", "are", "my", "parents", "is", "child"] },
+            { "type": "type_translation", "prompt": "der Opa", "promptLang": "de", "answerLang": "en", "accepted": ["grandpa", "grandfather", "the grandpa"] },
+            { "type": "select_translation", "prompt": "parents", "promptLang": "en", "answerLang": "de", "correct": "die Eltern", "options": ["die Eltern", "die Familie", "die Kinder", "die Oma"] },
+            { "type": "fill_blank", "sentence": "Mein ___ heißt Max.", "correct": "Sohn", "options": ["Sohn", "Tochter", "Mutter"], "translation": "My son is called Max." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-s2",
+      "order": 2,
+      "title": "Possessives",
+      "tip": "Possessive words change with the noun's gender. Use **mein** (my) and **dein** (your) before masculine/neuter nouns, and add **-e** for feminine: *mein Vater* but *meine Mutter*. **Sein** means \"his\" and **ihr** means \"her\".",
+      "vocab": [
+        { "de": "mein", "en": "my (m/n)", "pos": "possessive" },
+        { "de": "meine", "en": "my (f)", "pos": "possessive" },
+        { "de": "dein", "en": "your (m/n)", "pos": "possessive" },
+        { "de": "deine", "en": "your (f)", "pos": "possessive" },
+        { "de": "sein", "en": "his", "pos": "possessive" },
+        { "de": "seine", "en": "his (f)", "pos": "possessive" },
+        { "de": "ihr", "en": "her", "pos": "possessive" },
+        { "de": "ihre", "en": "her (f)", "pos": "possessive" },
+        { "de": "der Hund", "en": "dog", "pos": "noun", "gender": "der" },
+        { "de": "die Katze", "en": "cat", "pos": "noun", "gender": "die" },
+        { "de": "das Haus", "en": "house", "pos": "noun", "gender": "das" },
+        { "de": "groß", "en": "big", "pos": "adjective" },
+        { "de": "klein", "en": "small", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u04-s2-l1",
+          "order": 1,
+          "title": "My and your",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Das ist ___ Mutter.", "correct": "meine", "options": ["meine", "mein", "deine"], "translation": "That is my mother." },
+            { "type": "fill_blank", "sentence": "Das ist ___ Vater.", "correct": "mein", "options": ["mein", "meine", "deine"], "translation": "That is my father." },
+            { "type": "match_pairs", "pairs": [ {"de": "mein", "en": "my"}, {"de": "dein", "en": "your"}, {"de": "sein", "en": "his"}, {"de": "ihr", "en": "her"}, {"de": "die Katze", "en": "cat"} ] },
+            { "type": "select_translation", "prompt": "deine Schwester", "promptLang": "de", "answerLang": "en", "correct": "your sister", "options": ["your sister", "my sister", "his sister", "her sister"] },
+            { "type": "listen_type", "audioText": "Mein Hund ist klein", "accepted": ["Mein Hund ist klein"], "translation": "My dog is small" },
+            { "type": "word_bank", "prompt": "Meine Katze ist klein.", "promptLang": "de", "answerLang": "en", "answer": "My cat is small", "bank": ["My", "cat", "is", "small", "big", "dog"] },
+            { "type": "type_translation", "prompt": "dein Hund", "promptLang": "de", "answerLang": "en", "accepted": ["your dog"] },
+            { "type": "select_translation", "prompt": "my (feminine)", "promptLang": "en", "answerLang": "de", "correct": "meine", "options": ["meine", "mein", "deine", "sein"] }
+          ]
+        },
+        {
+          "id": "a1-u04-s2-l2",
+          "order": 2,
+          "title": "His and her",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Das ist ___ Haus. (his)", "correct": "sein", "options": ["sein", "seine", "ihr"], "translation": "That is his house." },
+            { "type": "fill_blank", "sentence": "Das ist ___ Mutter. (her)", "correct": "ihre", "options": ["ihre", "ihr", "sein"], "translation": "That is her mother." },
+            { "type": "match_pairs", "pairs": [ {"de": "sein", "en": "his"}, {"de": "ihr", "en": "her"}, {"de": "der Hund", "en": "dog"}, {"de": "das Haus", "en": "house"}, {"de": "groß", "en": "big"} ] },
+            { "type": "select_translation", "prompt": "ihre Katze", "promptLang": "de", "answerLang": "en", "correct": "her cat", "options": ["her cat", "his cat", "your cat", "my cat"] },
+            { "type": "listen_type", "audioText": "Sein Haus ist groß", "accepted": ["Sein Haus ist groß", "Sein Haus ist gross"], "translation": "His house is big" },
+            { "type": "word_bank", "prompt": "Ihr Hund ist groß.", "promptLang": "de", "answerLang": "en", "answer": "Her dog is big", "bank": ["Her", "dog", "is", "big", "small", "his"] },
+            { "type": "type_translation", "prompt": "das Haus", "promptLang": "de", "answerLang": "en", "accepted": ["house", "the house"] },
+            { "type": "select_translation", "prompt": "his", "promptLang": "en", "answerLang": "de", "correct": "sein", "options": ["sein", "ihr", "mein", "dein"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

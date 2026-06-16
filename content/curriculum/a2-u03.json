@@ -1,0 +1,120 @@
+{
+  "id": "a2-u03",
+  "level": "A2",
+  "order": 3,
+  "title": "Reisen und Wege",
+  "subtitle": "Travel & Directions",
+  "description": "Talk about travel, transport and directions, and learn to give commands with the imperative.",
+  "color": "#58CC02",
+  "icon": "🚆",
+  "skills": [
+    {
+      "id": "a2-u03-s1",
+      "order": 1,
+      "title": "Travel & Transport",
+      "tip": "When asking for and giving directions, useful phrases include **Wie komme ich zum Bahnhof?** (How do I get to the station?) and **Geradeaus, dann links** (Straight ahead, then left). Remember that transport usually takes **mit dem** + dative: **mit dem Zug**, **mit dem Bus**, **mit dem Flugzeug**, but you go on foot with **zu Fuß**.",
+      "vocab": [
+        { "de": "der Bahnhof", "en": "train station", "pos": "noun", "gender": "der" },
+        { "de": "der Flughafen", "en": "airport", "pos": "noun", "gender": "der" },
+        { "de": "das Flugzeug", "en": "airplane", "pos": "noun", "gender": "das" },
+        { "de": "die Fahrkarte", "en": "ticket", "pos": "noun", "gender": "die" },
+        { "de": "der Zug", "en": "train", "pos": "noun", "gender": "der" },
+        { "de": "die Straße", "en": "street", "pos": "noun", "gender": "die" },
+        { "de": "links", "en": "left", "pos": "adverb" },
+        { "de": "rechts", "en": "right", "pos": "adverb" },
+        { "de": "geradeaus", "en": "straight ahead", "pos": "adverb" },
+        { "de": "die Ampel", "en": "traffic light", "pos": "noun", "gender": "die" },
+        { "de": "abfahren", "en": "to depart", "pos": "verb" },
+        { "de": "ankommen", "en": "to arrive", "pos": "verb" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u03-s1-l1",
+          "order": 1,
+          "title": "At the station",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Wie komme ich zum Bahnhof?", "promptLang": "de", "answerLang": "en", "correct": "How do I get to the station?", "options": ["How do I get to the station?", "Where is the airport?", "When does the train leave?", "How much is the ticket?"] },
+            { "type": "fill_blank", "sentence": "Ich fahre ___ dem Zug nach Köln.", "correct": "mit", "options": ["mit", "zu", "aus"], "translation": "I go to Cologne by train." },
+            { "type": "select_translation", "prompt": "I need a ticket to Munich.", "promptLang": "en", "answerLang": "de", "correct": "Ich brauche eine Fahrkarte nach München.", "options": ["Ich brauche eine Fahrkarte nach München.", "Ich brauche ein Flugzeug nach München.", "Ich habe eine Fahrkarte nach München.", "Ich brauche einen Bahnhof nach München."] },
+            { "type": "word_bank", "prompt": "Der Zug fährt um zehn Uhr ab.", "promptLang": "de", "answerLang": "en", "answer": "The train departs at ten o'clock", "bank": ["The", "train", "departs", "at", "ten", "o'clock", "arrives", "bus"] },
+            { "type": "fill_blank", "sentence": "Wann kommt der Zug ___?", "correct": "an", "options": ["an", "ab", "auf"], "translation": "When does the train arrive?" },
+            { "type": "match_pairs", "pairs": [ {"de":"der Bahnhof","en":"train station"}, {"de":"der Flughafen","en":"airport"}, {"de":"die Fahrkarte","en":"ticket"}, {"de":"der Zug","en":"train"}, {"de":"das Flugzeug","en":"airplane"} ] },
+            { "type": "type_translation", "prompt": "Wo ist der Flughafen?", "promptLang": "de", "answerLang": "en", "accepted": ["Where is the airport?"] },
+            { "type": "listen_type", "audioText": "Der Zug nach Berlin fährt um neun Uhr ab.", "accepted": ["Der Zug nach Berlin fährt um neun Uhr ab."], "translation": "The train to Berlin departs at nine o'clock." }
+          ]
+        },
+        {
+          "id": "a2-u03-s1-l2",
+          "order": 2,
+          "title": "Finding the way",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Gehen Sie geradeaus und dann links.", "promptLang": "de", "answerLang": "en", "correct": "Go straight ahead and then left", "options": ["Go straight ahead and then left", "Go right and then straight", "Go left and then right", "Turn around and go back"] },
+            { "type": "word_bank", "prompt": "An der Ampel rechts.", "promptLang": "de", "answerLang": "en", "answer": "At the traffic light right", "bank": ["At", "the", "traffic", "light", "right", "left", "street"] },
+            { "type": "fill_blank", "sentence": "Die Bank ist auf der linken ___.", "correct": "Straße", "options": ["Straße", "Seite", "Ampel"], "translation": "The bank is on the left side." },
+            { "type": "type_translation", "prompt": "Turn right at the traffic light.", "promptLang": "en", "answerLang": "de", "accepted": ["An der Ampel rechts.", "An der Ampel nach rechts.", "Gehen Sie an der Ampel rechts."] },
+            { "type": "select_translation", "prompt": "Die Straße ist die zweite links.", "promptLang": "de", "answerLang": "en", "correct": "The street is the second on the left", "options": ["The street is the second on the left", "The street is the first on the right", "The street is straight ahead", "The street is the second on the right"] },
+            { "type": "match_pairs", "pairs": [ {"de":"links","en":"left"}, {"de":"rechts","en":"right"}, {"de":"geradeaus","en":"straight ahead"}, {"de":"die Straße","en":"street"}, {"de":"die Ampel","en":"traffic light"} ] },
+            { "type": "fill_blank", "sentence": "Gehen Sie ___ bis zur Kirche.", "correct": "geradeaus", "options": ["geradeaus", "links", "rechts"], "translation": "Go straight ahead to the church." },
+            { "type": "listen_type", "audioText": "An der Ampel gehen Sie links.", "accepted": ["An der Ampel gehen Sie links."], "translation": "At the traffic light, go left." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u03-s2",
+      "order": 2,
+      "title": "The Imperative",
+      "tip": "The imperative gives commands. For *Sie* (formal), keep the verb + Sie: **Nehmen Sie die erste Straße!** For *du* (informal), drop the **-st** ending: du gehst → **Geh!**, du fährst → **Fahr!**. For *ihr* (plural), use the ihr-form without the pronoun: **Geht!**, **Nehmt!**. Note that *sein* is irregular: **Sei** (du), **Seien Sie** (Sie).",
+      "vocab": [
+        { "de": "nehmen", "en": "to take", "pos": "verb" },
+        { "de": "fahren", "en": "to drive/go", "pos": "verb" },
+        { "de": "gehen", "en": "to go/walk", "pos": "verb" },
+        { "de": "warten", "en": "to wait", "pos": "verb" },
+        { "de": "kommen", "en": "to come", "pos": "verb" },
+        { "de": "die U-Bahn", "en": "subway", "pos": "noun", "gender": "die" },
+        { "de": "die Ecke", "en": "corner", "pos": "noun", "gender": "die" },
+        { "de": "die Brücke", "en": "bridge", "pos": "noun", "gender": "die" },
+        { "de": "der Weg", "en": "way/path", "pos": "noun", "gender": "der" },
+        { "de": "vorsichtig", "en": "careful", "pos": "adjective" },
+        { "de": "schnell", "en": "fast/quick", "pos": "adjective" },
+        { "de": "langsam", "en": "slow", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u03-s2-l1",
+          "order": 1,
+          "title": "Formal commands",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Nehmen Sie die U-Bahn!", "promptLang": "de", "answerLang": "en", "correct": "Take the subway!", "options": ["Take the subway!", "Take the bus!", "Take the train!", "I take the subway"] },
+            { "type": "fill_blank", "sentence": "___ Sie an der Ecke links!", "correct": "Gehen", "options": ["Gehen", "Geht", "Geh"], "translation": "Go left at the corner!" },
+            { "type": "select_translation", "prompt": "Please wait here! (formal)", "promptLang": "en", "answerLang": "de", "correct": "Warten Sie bitte hier!", "options": ["Warten Sie bitte hier!", "Wart bitte hier!", "Wartet bitte hier!", "Sie warten bitte hier"] },
+            { "type": "word_bank", "prompt": "Fahren Sie über die Brücke!", "promptLang": "de", "answerLang": "en", "answer": "Drive over the bridge", "bank": ["Drive", "over", "the", "bridge", "corner", "walk", "under"] },
+            { "type": "fill_blank", "sentence": "___ Sie bitte langsam!", "correct": "Fahren", "options": ["Fahren", "Fahr", "Fahrt"], "translation": "Please drive slowly!" },
+            { "type": "match_pairs", "pairs": [ {"de":"nehmen","en":"to take"}, {"de":"warten","en":"to wait"}, {"de":"die U-Bahn","en":"subway"}, {"de":"die Ecke","en":"corner"}, {"de":"die Brücke","en":"bridge"} ] },
+            { "type": "type_translation", "prompt": "Kommen Sie bitte mit!", "promptLang": "de", "answerLang": "en", "accepted": ["Please come along!", "Come along, please!", "Come with me, please!"] },
+            { "type": "listen_type", "audioText": "Nehmen Sie die erste Straße rechts!", "accepted": ["Nehmen Sie die erste Straße rechts!"], "translation": "Take the first street on the right!" }
+          ]
+        },
+        {
+          "id": "a2-u03-s2-l2",
+          "order": 2,
+          "title": "Informal commands",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Fahr vorsichtig!", "promptLang": "de", "answerLang": "en", "correct": "Drive carefully!", "options": ["Drive carefully!", "Drive fast!", "Walk carefully!", "Wait carefully!"] },
+            { "type": "fill_blank", "sentence": "___ schnell, der Bus kommt!", "correct": "Komm", "options": ["Komm", "Kommen", "Kommt"], "translation": "Come quickly, the bus is coming!" },
+            { "type": "word_bank", "prompt": "Nimm die U-Bahn zum Bahnhof!", "promptLang": "de", "answerLang": "en", "answer": "Take the subway to the station", "bank": ["Take", "the", "subway", "to", "station", "bus", "from"] },
+            { "type": "type_translation", "prompt": "Wait here, please! (informal)", "promptLang": "en", "answerLang": "de", "accepted": ["Warte hier, bitte!", "Warte bitte hier!", "Bitte warte hier!"] },
+            { "type": "select_translation", "prompt": "Geh geradeaus und dann nach rechts!", "promptLang": "de", "answerLang": "en", "correct": "Go straight ahead and then to the right!", "options": ["Go straight ahead and then to the right!", "Go left and then straight!", "Drive straight and then left!", "Walk back and then right!"] },
+            { "type": "match_pairs", "pairs": [ {"de":"gehen","en":"to go"}, {"de":"kommen","en":"to come"}, {"de":"vorsichtig","en":"careful"}, {"de":"schnell","en":"fast"}, {"de":"langsam","en":"slow"} ] },
+            { "type": "fill_blank", "sentence": "___ langsam, der Weg ist gefährlich!", "correct": "Fahr", "options": ["Fahr", "Fahren", "Fährst"], "translation": "Drive slowly, the path is dangerous!" },
+            { "type": "listen_type", "audioText": "Nimm den Bus und fahr zum Flughafen!", "accepted": ["Nimm den Bus und fahr zum Flughafen!"], "translation": "Take the bus and go to the airport!" }
+          ]
+        }
+      ]
+    }
+  ]
+}

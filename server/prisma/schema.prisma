@@ -1,0 +1,164 @@
+// Fuchs — Prisma schema (SQLite)
+// Models the German course content, user accounts, progress, gamification and SRS.
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// ----------------------------- Users -----------------------------
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  displayName  String
+  avatarSeed   String   @default("fox")
+  createdAt    DateTime @default(now())
+
+  // Gamification
+  xp              Int      @default(0)
+  weeklyXp        Int      @default(0)
+  gems            Int      @default(100)
+  hearts          Int      @default(5)
+  heartsUpdatedAt DateTime @default(now())
+  streak          Int      @default(0)
+  longestStreak   Int      @default(0)
+  lastActiveDate  String? // YYYY-MM-DD (user local day)
+  freezeCount     Int      @default(0)
+
+  // Daily goal
+  dailyGoalXp Int     @default(30)
+  dailyXp     Int     @default(0)
+  dailyXpDate String? // YYYY-MM-DD
+
+  // League / leaderboard
+  leagueTier Int     @default(0) // index into LEAGUES table in code
+  weekStart  String? // Monday (YYYY-MM-DD) of the current league week
+
+  // Settings
+  soundEnabled  Boolean @default(true)
+  theme         String  @default("system") // system | light | dark
+  reducedMotion Boolean @default(false)
+
+  isBot Boolean @default(false)
+
+  lessonProgress LessonProgress[]
+  reviewCards    ReviewCard[]
+}
+
+// --------------------------- Curriculum --------------------------
+
+model Course {
+  id       String @id
+  code     String @unique
+  name     String
+  fromLang String
+  toLang   String
+  units    Unit[]
+}
+
+model Unit {
+  id          String @id
+  courseId    String
+  course      Course @relation(fields: [courseId], references: [id])
+  level       String
+  order       Int
+  title       String
+  subtitle    String
+  description String
+  color       String
+  icon        String
+  skills      Skill[]
+}
+
+model Skill {
+  id      String   @id
+  unitId  String
+  unit    Unit     @relation(fields: [unitId], references: [id])
+  order   Int
+  title   String
+  tip     String
+  lessons Lesson[]
+  words   Word[]
+}
+
+model Lesson {
+  id        String           @id
+  skillId   String
+  skill     Skill            @relation(fields: [skillId], references: [id])
+  order     Int
+  title     String
+  xp        Int
+  exercises Exercise[]
+  progress  LessonProgress[]
+}
+
+model Exercise {
+  id       String @id @default(cuid())
+  lessonId String
+  lesson   Lesson @relation(fields: [lessonId], references: [id])
+  order    Int
+  type     String
+  data     String // JSON-encoded exercise payload
+}
+
+model Word {
+  id          String       @id @default(cuid())
+  skillId     String
+  skill       Skill        @relation(fields: [skillId], references: [id])
+  de          String
+  en          String
+  pos         String?
+  gender      String?
+  reviewCards ReviewCard[]
+}
+
+// --------------------------- Progress ----------------------------
+
+model LessonProgress {
+  id              String    @id @default(cuid())
+  userId          String
+  user            User      @relation(fields: [userId], references: [id])
+  lessonId        String
+  lesson          Lesson    @relation(fields: [lessonId], references: [id])
+  completed       Boolean   @default(false)
+  bestScore       Int       @default(0) // percentage 0-100
+  timesCompleted  Int       @default(0)
+  lastCompletedAt DateTime?
+
+  @@unique([userId, lessonId])
+}
+
+// Spaced-repetition card (SM-2) — one per (user, word)
+model ReviewCard {
+  id           String    @id @default(cuid())
+  userId       String
+  user         User      @relation(fields: [userId], references: [id])
+  wordId       String
+  word         Word      @relation(fields: [wordId], references: [id])
+  easeFactor   Float     @default(2.5)
+  intervalDays Int       @default(0)
+  repetitions  Int       @default(0)
+  dueDate      DateTime  @default(now())
+  lastReviewed DateTime?
+
+  @@unique([userId, wordId])
+}
+
+// Achievement definitions are seeded; unlock state is computed from user stats.
+model Achievement {
+  id          String @id
+  code        String @unique
+  title       String
+  description String
+  icon        String
+  color       String
+  metric      String // totalXp | streak | longestStreak | lessonsCompleted | unitsCompleted | perfectLessons | wordsLearned | gems
+  threshold   Int
+  order       Int    @default(0)
+}

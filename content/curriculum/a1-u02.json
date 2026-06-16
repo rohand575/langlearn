@@ -1,0 +1,629 @@
+{
+  "id": "a1-u02",
+  "level": "A1",
+  "order": 2,
+  "title": "Wer bist du?",
+  "subtitle": "Who Are You?",
+  "description": "Meet the personal pronouns, learn the essential verb \"sein\" (to be), and ask simple questions with German question words.",
+  "color": "#1CB0F6",
+  "icon": "🧑",
+  "skills": [
+    {
+      "id": "a1-u02-s1",
+      "order": 1,
+      "title": "Pronouns & sein",
+      "tip": "The verb **sein** (to be) is irregular, so memorize it: **ich bin** (I am), **du bist** (you are), **er/sie/es ist** (he/she/it is), **wir sind** (we are), **ihr seid** (you all are), **sie/Sie sind** (they/you are).",
+      "vocab": [
+        {
+          "de": "ich",
+          "en": "I",
+          "pos": "pronoun"
+        },
+        {
+          "de": "du",
+          "en": "you (informal)",
+          "pos": "pronoun"
+        },
+        {
+          "de": "er",
+          "en": "he",
+          "pos": "pronoun"
+        },
+        {
+          "de": "sie",
+          "en": "she / they",
+          "pos": "pronoun"
+        },
+        {
+          "de": "es",
+          "en": "it",
+          "pos": "pronoun"
+        },
+        {
+          "de": "wir",
+          "en": "we",
+          "pos": "pronoun"
+        },
+        {
+          "de": "ihr",
+          "en": "you all",
+          "pos": "pronoun"
+        },
+        {
+          "de": "Sie",
+          "en": "you (formal)",
+          "pos": "pronoun"
+        },
+        {
+          "de": "bin",
+          "en": "am",
+          "pos": "verb"
+        },
+        {
+          "de": "bist",
+          "en": "are (you)",
+          "pos": "verb"
+        },
+        {
+          "de": "ist",
+          "en": "is",
+          "pos": "verb"
+        },
+        {
+          "de": "sind",
+          "en": "are (we/they)",
+          "pos": "verb"
+        },
+        {
+          "de": "der Freund",
+          "en": "friend (male)",
+          "pos": "noun",
+          "gender": "der"
+        },
+        {
+          "de": "die Freundin",
+          "en": "friend (female)",
+          "pos": "noun",
+          "gender": "die"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u02-s1-l1",
+          "order": 1,
+          "title": "I am, you are",
+          "xp": 10,
+          "exercises": [
+            {
+              "type": "fill_blank",
+              "sentence": "Ich ___ Anna.",
+              "correct": "bin",
+              "options": [
+                "bin",
+                "bist",
+                "ist"
+              ],
+              "translation": "I am Anna."
+            },
+            {
+              "type": "fill_blank",
+              "sentence": "Du ___ Thomas.",
+              "correct": "bist",
+              "options": [
+                "bist",
+                "bin",
+                "sind"
+              ],
+              "translation": "You are Thomas."
+            },
+            {
+              "type": "match_pairs",
+              "pairs": [
+                {
+                  "de": "ich",
+                  "en": "I"
+                },
+                {
+                  "de": "du",
+                  "en": "you"
+                },
+                {
+                  "de": "er",
+                  "en": "he"
+                },
+                {
+                  "de": "sie",
+                  "en": "she"
+                },
+                {
+                  "de": "es",
+                  "en": "it"
+                }
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "ich bin",
+              "promptLang": "de",
+              "answerLang": "en",
+              "correct": "I am",
+              "options": [
+                "I am",
+                "you are",
+                "he is",
+                "we are"
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audioText": "Ich bin Thomas",
+              "accepted": [
+                "Ich bin Thomas"
+              ],
+              "translation": "I am Thomas"
+            },
+            {
+              "type": "word_bank",
+              "prompt": "Du bist mein Freund.",
+              "promptLang": "de",
+              "answerLang": "en",
+              "answer": "You are my friend",
+              "bank": [
+                "You",
+                "are",
+                "my",
+                "friend",
+                "I",
+                "am"
+              ]
+            },
+            {
+              "type": "type_translation",
+              "prompt": "ich bin",
+              "promptLang": "de",
+              "answerLang": "en",
+              "accepted": [
+                "I am",
+                "i'm"
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "he",
+              "promptLang": "en",
+              "answerLang": "de",
+              "correct": "er",
+              "options": [
+                "er",
+                "sie",
+                "es",
+                "wir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s1-l2",
+          "order": 2,
+          "title": "He, she, we are",
+          "xp": 10,
+          "exercises": [
+            {
+              "type": "fill_blank",
+              "sentence": "Er ___ mein Freund.",
+              "correct": "ist",
+              "options": [
+                "ist",
+                "bin",
+                "bist"
+              ],
+              "translation": "He is my friend."
+            },
+            {
+              "type": "fill_blank",
+              "sentence": "Wir ___ aus Berlin.",
+              "correct": "sind",
+              "options": [
+                "sind",
+                "ist",
+                "bist"
+              ],
+              "translation": "We are from Berlin."
+            },
+            {
+              "type": "match_pairs",
+              "pairs": [
+                {
+                  "de": "wir",
+                  "en": "we"
+                },
+                {
+                  "de": "ihr",
+                  "en": "you all"
+                },
+                {
+                  "de": "Sie",
+                  "en": "you (formal)"
+                },
+                {
+                  "de": "ist",
+                  "en": "is"
+                },
+                {
+                  "de": "sind",
+                  "en": "are"
+                }
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audioText": "Sie ist meine Freundin",
+              "accepted": [
+                "Sie ist meine Freundin"
+              ],
+              "translation": "She is my friend"
+            },
+            {
+              "type": "word_bank",
+              "prompt": "Wir sind aus Berlin.",
+              "promptLang": "de",
+              "answerLang": "en",
+              "answer": "We are from Berlin",
+              "bank": [
+                "We",
+                "are",
+                "from",
+                "Berlin",
+                "is",
+                "you"
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "die Freundin",
+              "promptLang": "de",
+              "answerLang": "en",
+              "correct": "friend (female)",
+              "options": [
+                "friend (female)",
+                "friend (male)",
+                "woman",
+                "girl"
+              ]
+            },
+            {
+              "type": "type_translation",
+              "prompt": "Sie sind",
+              "promptLang": "de",
+              "answerLang": "en",
+              "accepted": [
+                "they are",
+                "you are",
+                "you are (formal)"
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "we are",
+              "promptLang": "en",
+              "answerLang": "de",
+              "correct": "wir sind",
+              "options": [
+                "wir sind",
+                "ihr seid",
+                "sie ist",
+                "ich bin"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-s2",
+      "order": 2,
+      "title": "W-Questions",
+      "tip": "German question words mostly start with **W**: **wer** (who), **was** (what), **woher** (where from), **wo** (where), and **wie** (how). In a question, the verb comes right after the question word: *Woher kommst du?*",
+      "vocab": [
+        {
+          "de": "wer",
+          "en": "who",
+          "pos": "pronoun"
+        },
+        {
+          "de": "was",
+          "en": "what",
+          "pos": "pronoun"
+        },
+        {
+          "de": "wo",
+          "en": "where",
+          "pos": "adverb"
+        },
+        {
+          "de": "woher",
+          "en": "where from",
+          "pos": "adverb"
+        },
+        {
+          "de": "wie",
+          "en": "how",
+          "pos": "adverb"
+        },
+        {
+          "de": "kommen",
+          "en": "to come",
+          "pos": "verb"
+        },
+        {
+          "de": "ich komme aus",
+          "en": "I come from",
+          "pos": "phrase"
+        },
+        {
+          "de": "das Land",
+          "en": "country",
+          "pos": "noun",
+          "gender": "das"
+        },
+        {
+          "de": "die Stadt",
+          "en": "city",
+          "pos": "noun",
+          "gender": "die"
+        },
+        {
+          "de": "Deutschland",
+          "en": "Germany",
+          "pos": "proper noun"
+        },
+        {
+          "de": "Österreich",
+          "en": "Austria",
+          "pos": "proper noun"
+        },
+        {
+          "de": "die Schweiz",
+          "en": "Switzerland",
+          "pos": "noun",
+          "gender": "die"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u02-s2-l1",
+          "order": 1,
+          "title": "Who and what",
+          "xp": 10,
+          "exercises": [
+            {
+              "type": "select_translation",
+              "prompt": "wer",
+              "promptLang": "de",
+              "answerLang": "en",
+              "correct": "who",
+              "options": [
+                "who",
+                "what",
+                "where",
+                "how"
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "was",
+              "promptLang": "de",
+              "answerLang": "en",
+              "correct": "what",
+              "options": [
+                "what",
+                "who",
+                "when",
+                "why"
+              ]
+            },
+            {
+              "type": "fill_blank",
+              "sentence": "___ bist du?",
+              "correct": "Wer",
+              "options": [
+                "Wer",
+                "Was",
+                "Wie"
+              ],
+              "translation": "Who are you?"
+            },
+            {
+              "type": "match_pairs",
+              "pairs": [
+                {
+                  "de": "wer",
+                  "en": "who"
+                },
+                {
+                  "de": "was",
+                  "en": "what"
+                },
+                {
+                  "de": "wo",
+                  "en": "where"
+                },
+                {
+                  "de": "woher",
+                  "en": "where from"
+                },
+                {
+                  "de": "wie",
+                  "en": "how"
+                }
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audioText": "Wer ist das?",
+              "accepted": [
+                "Wer ist das?",
+                "Wer ist das"
+              ],
+              "translation": "Who is that?"
+            },
+            {
+              "type": "word_bank",
+              "prompt": "Was ist das?",
+              "promptLang": "de",
+              "answerLang": "en",
+              "answer": "What is that",
+              "bank": [
+                "What",
+                "is",
+                "that",
+                "who",
+                "where",
+                "this"
+              ]
+            },
+            {
+              "type": "type_translation",
+              "prompt": "Wer ist das?",
+              "promptLang": "de",
+              "answerLang": "en",
+              "accepted": [
+                "Who is that?",
+                "Who is this?",
+                "who is that"
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "where",
+              "promptLang": "en",
+              "answerLang": "de",
+              "correct": "wo",
+              "options": [
+                "wo",
+                "wer",
+                "was",
+                "wie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a1-u02-s2-l2",
+          "order": 2,
+          "title": "Where are you from?",
+          "xp": 10,
+          "exercises": [
+            {
+              "type": "fill_blank",
+              "sentence": "___ kommst du?",
+              "correct": "Woher",
+              "options": [
+                "Woher",
+                "Wer",
+                "Was"
+              ],
+              "translation": "Where are you from?"
+            },
+            {
+              "type": "fill_blank",
+              "sentence": "Ich komme ___ Deutschland.",
+              "correct": "aus",
+              "options": [
+                "aus",
+                "in",
+                "wo"
+              ],
+              "translation": "I come from Germany."
+            },
+            {
+              "type": "select_translation",
+              "prompt": "die Schweiz",
+              "promptLang": "de",
+              "answerLang": "en",
+              "correct": "Switzerland",
+              "options": [
+                "Switzerland",
+                "Austria",
+                "Germany",
+                "city"
+              ]
+            },
+            {
+              "type": "match_pairs",
+              "pairs": [
+                {
+                  "de": "Deutschland",
+                  "en": "Germany"
+                },
+                {
+                  "de": "Österreich",
+                  "en": "Austria"
+                },
+                {
+                  "de": "die Schweiz",
+                  "en": "Switzerland"
+                },
+                {
+                  "de": "das Land",
+                  "en": "country"
+                },
+                {
+                  "de": "die Stadt",
+                  "en": "city"
+                }
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audioText": "Woher kommst du?",
+              "accepted": [
+                "Woher kommst du?",
+                "Woher kommst du"
+              ],
+              "translation": "Where are you from?"
+            },
+            {
+              "type": "word_bank",
+              "prompt": "Ich komme aus Österreich.",
+              "promptLang": "de",
+              "answerLang": "en",
+              "answer": "I come from Austria",
+              "bank": [
+                "I",
+                "come",
+                "from",
+                "Austria",
+                "Germany",
+                "go"
+              ]
+            },
+            {
+              "type": "type_translation",
+              "prompt": "das Land",
+              "promptLang": "de",
+              "answerLang": "en",
+              "accepted": [
+                "country",
+                "the country"
+              ]
+            },
+            {
+              "type": "select_translation",
+              "prompt": "I come from",
+              "promptLang": "en",
+              "answerLang": "de",
+              "correct": "ich komme aus",
+              "options": [
+                "ich komme aus",
+                "ich bin aus",
+                "woher kommst du",
+                "ich heiße"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

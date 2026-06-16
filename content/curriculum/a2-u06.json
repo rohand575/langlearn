@@ -1,0 +1,121 @@
+{
+  "id": "a2-u06",
+  "level": "A2",
+  "order": 6,
+  "title": "Der Vergleich",
+  "subtitle": "Comparisons & Clothing",
+  "description": "Compare things with comparatives and superlatives and describe clothing and everyday objects.",
+  "color": "#FF9600",
+  "icon": "👕",
+  "skills": [
+    {
+      "id": "a2-u06-s1",
+      "order": 1,
+      "title": "Vergleiche",
+      "tip": "To compare two things, add **-er** and use **als** (*than*): *Er ist **größer als** ich*. For the superlative, use **am ...-sten**: *Sie ist **am größten***. Some common words are irregular: **gut → besser → am besten** and **viel → mehr → am meisten**.",
+      "vocab": [
+        { "de": "groß", "en": "big / tall", "pos": "adjective" },
+        { "de": "größer", "en": "bigger / taller", "pos": "adjective" },
+        { "de": "klein", "en": "small", "pos": "adjective" },
+        { "de": "gut", "en": "good", "pos": "adjective" },
+        { "de": "besser", "en": "better", "pos": "adjective" },
+        { "de": "schnell", "en": "fast", "pos": "adjective" },
+        { "de": "teuer", "en": "expensive", "pos": "adjective" },
+        { "de": "billig", "en": "cheap", "pos": "adjective" },
+        { "de": "alt", "en": "old", "pos": "adjective" },
+        { "de": "jung", "en": "young", "pos": "adjective" },
+        { "de": "als", "en": "than", "pos": "conjunction" },
+        { "de": "die Stadt", "en": "city", "pos": "noun", "gender": "die" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u06-s1-l1",
+          "order": 1,
+          "title": "größer als",
+          "xp": 15,
+          "exercises": [
+            { "type": "word_bank", "prompt": "Er ist größer als ich.", "promptLang": "de", "answerLang": "en", "answer": "He is taller than me", "bank": ["He", "is", "taller", "than", "me", "smaller", "you"] },
+            { "type": "fill_blank", "sentence": "Berlin ist ___ als München.", "correct": "größer", "options": ["größer", "groß", "am größten"], "translation": "Berlin is bigger than Munich." },
+            { "type": "match_pairs", "pairs": [ {"de": "groß", "en": "big"}, {"de": "klein", "en": "small"}, {"de": "schnell", "en": "fast"}, {"de": "teuer", "en": "expensive"}, {"de": "billig", "en": "cheap"} ] },
+            { "type": "select_translation", "prompt": "Mein Auto ist schneller als dein Auto.", "promptLang": "de", "answerLang": "en", "correct": "My car is faster than your car", "options": ["My car is faster than your car", "My car is as fast as your car", "Your car is faster than mine", "My car is slower than your car"] },
+            { "type": "listen_type", "audioText": "Diese Stadt ist kleiner als Berlin.", "accepted": ["Diese Stadt ist kleiner als Berlin."], "translation": "This city is smaller than Berlin." },
+            { "type": "type_translation", "prompt": "Sie ist jünger als ihr Bruder.", "promptLang": "de", "answerLang": "en", "accepted": ["She is younger than her brother", "She is younger than her brother."] },
+            { "type": "select_translation", "prompt": "cheaper", "promptLang": "en", "answerLang": "de", "correct": "billiger", "options": ["billiger", "billig", "teurer", "am billigsten"] },
+            { "type": "fill_blank", "sentence": "Mein Handy ist ___ als dein Handy.", "correct": "teurer", "options": ["teurer", "teuer", "am teuersten"], "translation": "My phone is more expensive than your phone." }
+          ]
+        },
+        {
+          "id": "a2-u06-s1-l2",
+          "order": 2,
+          "title": "am besten",
+          "xp": 15,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Anna spricht ___ Deutsch in der Klasse.", "correct": "am besten", "options": ["am besten", "besser", "gut"], "translation": "Anna speaks German the best in the class." },
+            { "type": "select_translation", "prompt": "Dieses Buch ist besser als der Film.", "promptLang": "de", "answerLang": "en", "correct": "This book is better than the movie", "options": ["This book is better than the movie", "This book is as good as the movie", "The movie is better than the book", "This book is the best"] },
+            { "type": "match_pairs", "pairs": [ {"de": "gut", "en": "good"}, {"de": "besser", "en": "better"}, {"de": "alt", "en": "old"}, {"de": "jung", "en": "young"}, {"de": "die Stadt", "en": "city"} ] },
+            { "type": "listen_type", "audioText": "Der Zug ist am schnellsten.", "accepted": ["Der Zug ist am schnellsten."], "translation": "The train is the fastest." },
+            { "type": "word_bank", "prompt": "Dieses Restaurant ist das beste in der Stadt.", "promptLang": "de", "answerLang": "en", "answer": "This restaurant is the best in the city", "bank": ["This", "restaurant", "is", "the", "best", "in", "city", "worst", "biggest"] },
+            { "type": "type_translation", "prompt": "He runs the fastest.", "promptLang": "en", "answerLang": "de", "accepted": ["Er läuft am schnellsten.", "Er läuft am schnellsten", "Er rennt am schnellsten."] },
+            { "type": "fill_blank", "sentence": "Mein Großvater ist der ___ in der Familie.", "correct": "älteste", "options": ["älteste", "ältere", "alt"], "translation": "My grandfather is the oldest in the family." },
+            { "type": "type_translation", "prompt": "Das Wetter ist heute besser als gestern.", "promptLang": "de", "answerLang": "en", "accepted": ["The weather is better today than yesterday", "Today the weather is better than yesterday", "The weather today is better than yesterday"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u06-s2",
+      "order": 2,
+      "title": "Kleidung",
+      "tip": "When you describe clothing, the adjective ending changes after **der/die/das**: *die **rote** Jacke*, *das **blaue** Hemd*. To say something fits or suits you, use **passen** (*to fit*) and **stehen** (*to suit*): *Das Kleid **steht dir gut***.",
+      "vocab": [
+        { "de": "die Kleidung", "en": "clothing", "pos": "noun", "gender": "die" },
+        { "de": "das Hemd", "en": "shirt", "pos": "noun", "gender": "das" },
+        { "de": "die Hose", "en": "trousers", "pos": "noun", "gender": "die" },
+        { "de": "das Kleid", "en": "dress", "pos": "noun", "gender": "das" },
+        { "de": "die Jacke", "en": "jacket", "pos": "noun", "gender": "die" },
+        { "de": "der Schuh", "en": "shoe", "pos": "noun", "gender": "der" },
+        { "de": "der Pullover", "en": "sweater", "pos": "noun", "gender": "der" },
+        { "de": "der Rock", "en": "skirt", "pos": "noun", "gender": "der" },
+        { "de": "tragen", "en": "to wear", "pos": "verb" },
+        { "de": "passen", "en": "to fit", "pos": "verb" },
+        { "de": "anprobieren", "en": "to try on", "pos": "verb" },
+        { "de": "bequem", "en": "comfortable", "pos": "adjective" },
+        { "de": "modern", "en": "modern / fashionable", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u06-s2-l1",
+          "order": 1,
+          "title": "Was trägst du?",
+          "xp": 15,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "das Hemd", "en": "shirt"}, {"de": "die Hose", "en": "trousers"}, {"de": "das Kleid", "en": "dress"}, {"de": "die Jacke", "en": "jacket"}, {"de": "der Schuh", "en": "shoe"} ] },
+            { "type": "select_translation", "prompt": "Ich trage heute eine blaue Jacke.", "promptLang": "de", "answerLang": "en", "correct": "I am wearing a blue jacket today", "options": ["I am wearing a blue jacket today", "I am buying a blue jacket today", "I am wearing a red jacket today", "I want a blue jacket today"] },
+            { "type": "fill_blank", "sentence": "Diese ___ ist zu eng für mich.", "correct": "Hose", "options": ["Hose", "Schuh", "Pullover"], "translation": "These trousers are too tight for me." },
+            { "type": "listen_type", "audioText": "Der Pullover ist sehr bequem.", "accepted": ["Der Pullover ist sehr bequem."], "translation": "The sweater is very comfortable." },
+            { "type": "word_bank", "prompt": "Das Kleid ist schöner als der Rock.", "promptLang": "de", "answerLang": "en", "answer": "The dress is prettier than the skirt", "bank": ["The", "dress", "is", "prettier", "than", "the", "skirt", "shirt", "uglier"] },
+            { "type": "type_translation", "prompt": "Sie trägt einen roten Pullover.", "promptLang": "de", "answerLang": "en", "accepted": ["She is wearing a red sweater", "She wears a red sweater", "She is wearing a red pullover"] },
+            { "type": "select_translation", "prompt": "shoe", "promptLang": "en", "answerLang": "de", "correct": "der Schuh", "options": ["der Schuh", "der Rock", "das Hemd", "die Jacke"] },
+            { "type": "fill_blank", "sentence": "Was ___ du heute zur Arbeit?", "correct": "trägst", "options": ["trägst", "passt", "probierst"], "translation": "What are you wearing to work today?" }
+          ]
+        },
+        {
+          "id": "a2-u06-s2-l2",
+          "order": 2,
+          "title": "Im Geschäft",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Kann ich die Hose anprobieren?", "promptLang": "de", "answerLang": "en", "correct": "Can I try on the trousers?", "options": ["Can I try on the trousers?", "Can I buy the trousers?", "Can I wash the trousers?", "Where are the trousers?"] },
+            { "type": "match_pairs", "pairs": [ {"de": "tragen", "en": "to wear"}, {"de": "passen", "en": "to fit"}, {"de": "anprobieren", "en": "to try on"}, {"de": "bequem", "en": "comfortable"}, {"de": "modern", "en": "modern"} ] },
+            { "type": "fill_blank", "sentence": "Diese Schuhe ___ mir leider nicht.", "correct": "passen", "options": ["passen", "tragen", "kaufen"], "translation": "Unfortunately, these shoes don't fit me." },
+            { "type": "listen_type", "audioText": "Das Hemd ist moderner als der Pullover.", "accepted": ["Das Hemd ist moderner als der Pullover."], "translation": "The shirt is more modern than the sweater." },
+            { "type": "word_bank", "prompt": "Die Jacke ist teurer als das Kleid.", "promptLang": "de", "answerLang": "en", "answer": "The jacket is more expensive than the dress", "bank": ["The", "jacket", "is", "more", "expensive", "than", "the", "dress", "cheaper", "shirt"] },
+            { "type": "type_translation", "prompt": "Can I try on the jacket?", "promptLang": "en", "answerLang": "de", "accepted": ["Kann ich die Jacke anprobieren?", "Darf ich die Jacke anprobieren?", "Kann ich die Jacke anprobieren"] },
+            { "type": "select_translation", "prompt": "comfortable", "promptLang": "en", "answerLang": "de", "correct": "bequem", "options": ["bequem", "modern", "teuer", "billig"] },
+            { "type": "type_translation", "prompt": "Dieses Kleid steht dir gut.", "promptLang": "de", "answerLang": "en", "accepted": ["This dress suits you", "This dress looks good on you", "This dress suits you well"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

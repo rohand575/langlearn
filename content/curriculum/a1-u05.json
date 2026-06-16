@@ -1,0 +1,120 @@
+{
+  "id": "a1-u05",
+  "level": "A1",
+  "order": 5,
+  "title": "Essen und Trinken",
+  "subtitle": "Food and Drink",
+  "description": "Name common foods and drinks, master the articles der, die, and das, and use the verbs essen, trinken, and mögen.",
+  "color": "#FF4B4B",
+  "icon": "🍞",
+  "skills": [
+    {
+      "id": "a1-u05-s1",
+      "order": 1,
+      "title": "Food & articles",
+      "tip": "Every German noun has one of three articles: **der** (masculine), **die** (feminine), or **das** (neuter). There's no reliable rule, so learn each food with its article: **das Brot** (bread), **der Apfel** (apple), **die Milch** (milk).",
+      "vocab": [
+        { "de": "das Brot", "en": "bread", "pos": "noun", "gender": "das" },
+        { "de": "der Käse", "en": "cheese", "pos": "noun", "gender": "der" },
+        { "de": "der Apfel", "en": "apple", "pos": "noun", "gender": "der" },
+        { "de": "die Banane", "en": "banana", "pos": "noun", "gender": "die" },
+        { "de": "das Ei", "en": "egg", "pos": "noun", "gender": "das" },
+        { "de": "der Fisch", "en": "fish", "pos": "noun", "gender": "der" },
+        { "de": "das Fleisch", "en": "meat", "pos": "noun", "gender": "das" },
+        { "de": "der Reis", "en": "rice", "pos": "noun", "gender": "der" },
+        { "de": "die Suppe", "en": "soup", "pos": "noun", "gender": "die" },
+        { "de": "der Salat", "en": "salad", "pos": "noun", "gender": "der" },
+        { "de": "die Kartoffel", "en": "potato", "pos": "noun", "gender": "die" },
+        { "de": "die Tomate", "en": "tomato", "pos": "noun", "gender": "die" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u05-s1-l1",
+          "order": 1,
+          "title": "Common foods",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "das Brot", "en": "bread"}, {"de": "der Käse", "en": "cheese"}, {"de": "der Apfel", "en": "apple"}, {"de": "die Banane", "en": "banana"}, {"de": "das Ei", "en": "egg"} ] },
+            { "type": "select_translation", "prompt": "das Brot", "promptLang": "de", "answerLang": "en", "correct": "bread", "options": ["bread", "cheese", "meat", "rice"] },
+            { "type": "select_translation", "prompt": "der Apfel", "promptLang": "de", "answerLang": "en", "correct": "apple", "options": ["apple", "banana", "tomato", "potato"] },
+            { "type": "fill_blank", "sentence": "Ich esse ___ Brot.", "correct": "das", "options": ["das", "der", "die"], "translation": "I eat the bread." },
+            { "type": "listen_type", "audioText": "Der Apfel ist rot", "accepted": ["Der Apfel ist rot"], "translation": "The apple is red" },
+            { "type": "word_bank", "prompt": "Das Brot ist frisch.", "promptLang": "de", "answerLang": "en", "answer": "The bread is fresh", "bank": ["The", "bread", "is", "fresh", "cheese", "old"] },
+            { "type": "type_translation", "prompt": "der Käse", "promptLang": "de", "answerLang": "en", "accepted": ["cheese", "the cheese"] },
+            { "type": "select_translation", "prompt": "egg", "promptLang": "en", "answerLang": "de", "correct": "das Ei", "options": ["das Ei", "der Fisch", "das Brot", "der Reis"] }
+          ]
+        },
+        {
+          "id": "a1-u05-s1-l2",
+          "order": 2,
+          "title": "More food",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "der Fisch", "en": "fish"}, {"de": "das Fleisch", "en": "meat"}, {"de": "der Reis", "en": "rice"}, {"de": "die Suppe", "en": "soup"}, {"de": "der Salat", "en": "salad"} ] },
+            { "type": "select_translation", "prompt": "das Fleisch", "promptLang": "de", "answerLang": "en", "correct": "meat", "options": ["meat", "fish", "rice", "soup"] },
+            { "type": "fill_blank", "sentence": "Die ___ ist heiß.", "correct": "Suppe", "options": ["Suppe", "Reis", "Apfel"], "translation": "The soup is hot." },
+            { "type": "listen_type", "audioText": "Ich mag Fisch und Reis", "accepted": ["Ich mag Fisch und Reis"], "translation": "I like fish and rice" },
+            { "type": "word_bank", "prompt": "Der Salat ist frisch.", "promptLang": "de", "answerLang": "en", "answer": "The salad is fresh", "bank": ["The", "salad", "is", "fresh", "soup", "hot"] },
+            { "type": "type_translation", "prompt": "die Kartoffel", "promptLang": "de", "answerLang": "en", "accepted": ["potato", "the potato"] },
+            { "type": "select_translation", "prompt": "tomato", "promptLang": "en", "answerLang": "de", "correct": "die Tomate", "options": ["die Tomate", "die Kartoffel", "der Salat", "die Suppe"] },
+            { "type": "fill_blank", "sentence": "Ich esse Fisch mit ___.", "correct": "Reis", "options": ["Reis", "Suppe", "Käse"], "translation": "I eat fish with rice." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u05-s2",
+      "order": 2,
+      "title": "Eat, drink, like",
+      "tip": "The verb **essen** (to eat) is irregular in the *du/er* forms: **ich esse**, **du isst**, **er isst**. **Trinken** (to drink) is regular: **ich trinke**, **du trinkst**. Use **mögen** to say what you like: **ich mag** Kaffee.",
+      "vocab": [
+        { "de": "essen", "en": "to eat", "pos": "verb" },
+        { "de": "trinken", "en": "to drink", "pos": "verb" },
+        { "de": "mögen", "en": "to like", "pos": "verb" },
+        { "de": "ich mag", "en": "I like", "pos": "phrase" },
+        { "de": "das Wasser", "en": "water", "pos": "noun", "gender": "das" },
+        { "de": "der Kaffee", "en": "coffee", "pos": "noun", "gender": "der" },
+        { "de": "der Tee", "en": "tea", "pos": "noun", "gender": "der" },
+        { "de": "die Milch", "en": "milk", "pos": "noun", "gender": "die" },
+        { "de": "der Saft", "en": "juice", "pos": "noun", "gender": "der" },
+        { "de": "das Bier", "en": "beer", "pos": "noun", "gender": "das" },
+        { "de": "der Wein", "en": "wine", "pos": "noun", "gender": "der" },
+        { "de": "lecker", "en": "delicious", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u05-s2-l1",
+          "order": 1,
+          "title": "Drinks",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "das Wasser", "en": "water"}, {"de": "der Kaffee", "en": "coffee"}, {"de": "der Tee", "en": "tea"}, {"de": "die Milch", "en": "milk"}, {"de": "der Saft", "en": "juice"} ] },
+            { "type": "select_translation", "prompt": "der Kaffee", "promptLang": "de", "answerLang": "en", "correct": "coffee", "options": ["coffee", "tea", "water", "juice"] },
+            { "type": "fill_blank", "sentence": "Ich ___ Wasser.", "correct": "trinke", "options": ["trinke", "trinkst", "esse"], "translation": "I drink water." },
+            { "type": "fill_blank", "sentence": "Du ___ Tee.", "correct": "trinkst", "options": ["trinkst", "trinke", "trinken"], "translation": "You drink tea." },
+            { "type": "listen_type", "audioText": "Ich trinke gern Kaffee", "accepted": ["Ich trinke gern Kaffee", "Ich trinke gerne Kaffee"], "translation": "I like to drink coffee" },
+            { "type": "word_bank", "prompt": "Ich trinke Wasser.", "promptLang": "de", "answerLang": "en", "answer": "I drink water", "bank": ["I", "drink", "water", "eat", "milk", "the"] },
+            { "type": "type_translation", "prompt": "trinken", "promptLang": "de", "answerLang": "en", "accepted": ["to drink", "drink"] },
+            { "type": "select_translation", "prompt": "milk", "promptLang": "en", "answerLang": "de", "correct": "die Milch", "options": ["die Milch", "der Saft", "das Wasser", "der Tee"] }
+          ]
+        },
+        {
+          "id": "a1-u05-s2-l2",
+          "order": 2,
+          "title": "Eating and liking",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ einen Apfel.", "correct": "esse", "options": ["esse", "isst", "essen"], "translation": "I eat an apple." },
+            { "type": "fill_blank", "sentence": "Du ___ Brot.", "correct": "isst", "options": ["isst", "esse", "essen"], "translation": "You eat bread." },
+            { "type": "match_pairs", "pairs": [ {"de": "essen", "en": "to eat"}, {"de": "trinken", "en": "to drink"}, {"de": "mögen", "en": "to like"}, {"de": "lecker", "en": "delicious"}, {"de": "das Bier", "en": "beer"} ] },
+            { "type": "select_translation", "prompt": "Ich mag Käse.", "promptLang": "de", "answerLang": "en", "correct": "I like cheese.", "options": ["I like cheese.", "I eat cheese.", "I drink cheese.", "I have cheese."] },
+            { "type": "listen_type", "audioText": "Das Brot ist lecker", "accepted": ["Das Brot ist lecker"], "translation": "The bread is delicious" },
+            { "type": "word_bank", "prompt": "Ich mag Kaffee.", "promptLang": "de", "answerLang": "en", "answer": "I like coffee", "bank": ["I", "like", "coffee", "eat", "drink", "tea"] },
+            { "type": "type_translation", "prompt": "lecker", "promptLang": "de", "answerLang": "en", "accepted": ["delicious", "tasty", "yummy"] },
+            { "type": "select_translation", "prompt": "to eat", "promptLang": "en", "answerLang": "de", "correct": "essen", "options": ["essen", "trinken", "mögen", "haben"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

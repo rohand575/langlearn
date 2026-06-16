@@ -1,0 +1,120 @@
+{
+  "id": "a2-u05",
+  "level": "A2",
+  "order": 5,
+  "title": "Die Arbeit",
+  "subtitle": "Work & Professions",
+  "description": "Talk about jobs and professions and explain reasons using the subordinate clauses weil and dass.",
+  "color": "#CE82FF",
+  "icon": "💼",
+  "skills": [
+    {
+      "id": "a2-u05-s1",
+      "order": 1,
+      "title": "Berufe",
+      "tip": "To say what someone does, use **Ich bin ... von Beruf** (*I am ... by profession*). Note that German drops the article here: **Ich bin Lehrer**, not *Ich bin ein Lehrer*. Many professions add **-in** for women: **der Lehrer** becomes **die Lehrerin**.",
+      "vocab": [
+        { "de": "der Arzt", "en": "doctor", "pos": "noun", "gender": "der" },
+        { "de": "die Ärztin", "en": "doctor (female)", "pos": "noun", "gender": "die" },
+        { "de": "der Lehrer", "en": "teacher", "pos": "noun", "gender": "der" },
+        { "de": "die Lehrerin", "en": "teacher (female)", "pos": "noun", "gender": "die" },
+        { "de": "der Ingenieur", "en": "engineer", "pos": "noun", "gender": "der" },
+        { "de": "die Krankenschwester", "en": "nurse", "pos": "noun", "gender": "die" },
+        { "de": "der Verkäufer", "en": "salesperson", "pos": "noun", "gender": "der" },
+        { "de": "der Beruf", "en": "profession", "pos": "noun", "gender": "der" },
+        { "de": "die Arbeit", "en": "work", "pos": "noun", "gender": "die" },
+        { "de": "das Büro", "en": "office", "pos": "noun", "gender": "das" },
+        { "de": "arbeiten", "en": "to work", "pos": "verb" },
+        { "de": "verdienen", "en": "to earn", "pos": "verb" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u05-s1-l1",
+          "order": 1,
+          "title": "Was bist du von Beruf?",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Ich bin Lehrer von Beruf.", "promptLang": "de", "answerLang": "en", "correct": "I am a teacher by profession", "options": ["I am a teacher by profession", "I was a teacher", "I want to be a teacher", "I work as a doctor"] },
+            { "type": "match_pairs", "pairs": [ {"de": "der Arzt", "en": "doctor"}, {"de": "der Lehrer", "en": "teacher"}, {"de": "der Ingenieur", "en": "engineer"}, {"de": "die Krankenschwester", "en": "nurse"}, {"de": "der Verkäufer", "en": "salesperson"} ] },
+            { "type": "fill_blank", "sentence": "Meine Schwester ist ___ im Krankenhaus.", "correct": "Ärztin", "options": ["Ärztin", "Arzt", "Lehrerin"], "translation": "My sister is a doctor at the hospital." },
+            { "type": "listen_type", "audioText": "Ich arbeite in einem großen Büro.", "accepted": ["Ich arbeite in einem großen Büro."], "translation": "I work in a big office." },
+            { "type": "word_bank", "prompt": "Sie ist Krankenschwester von Beruf.", "promptLang": "de", "answerLang": "en", "answer": "She is a nurse by profession", "bank": ["She", "is", "a", "nurse", "by", "profession", "doctor", "teacher"] },
+            { "type": "type_translation", "prompt": "Wo arbeitest du?", "promptLang": "de", "answerLang": "en", "accepted": ["Where do you work?", "Where do you work"] },
+            { "type": "select_translation", "prompt": "engineer", "promptLang": "en", "answerLang": "de", "correct": "der Ingenieur", "options": ["der Ingenieur", "der Arzt", "der Verkäufer", "der Lehrer"] },
+            { "type": "fill_blank", "sentence": "Er ___ jeden Tag von neun bis fünf.", "correct": "arbeitet", "options": ["arbeitet", "verdient", "wohnt"], "translation": "He works every day from nine to five." }
+          ]
+        },
+        {
+          "id": "a2-u05-s1-l2",
+          "order": 2,
+          "title": "Im Büro",
+          "xp": 15,
+          "exercises": [
+            { "type": "type_translation", "prompt": "Ich bin von Beruf Ingenieur.", "promptLang": "de", "answerLang": "en", "accepted": ["I am an engineer by profession", "I am an engineer", "I'm an engineer by profession"] },
+            { "type": "match_pairs", "pairs": [ {"de": "die Arbeit", "en": "work"}, {"de": "das Büro", "en": "office"}, {"de": "der Beruf", "en": "profession"}, {"de": "verdienen", "en": "to earn"}, {"de": "arbeiten", "en": "to work"} ] },
+            { "type": "select_translation", "prompt": "Sie verdient viel Geld.", "promptLang": "de", "answerLang": "en", "correct": "She earns a lot of money", "options": ["She earns a lot of money", "She spends a lot of money", "She works a lot", "She has a lot of money"] },
+            { "type": "listen_type", "audioText": "Mein Vater ist Verkäufer von Beruf.", "accepted": ["Mein Vater ist Verkäufer von Beruf."], "translation": "My father is a salesperson by profession." },
+            { "type": "fill_blank", "sentence": "Die ___ ist sehr interessant, aber anstrengend.", "correct": "Arbeit", "options": ["Arbeit", "Büro", "Beruf"], "translation": "The work is very interesting, but exhausting." },
+            { "type": "word_bank", "prompt": "Mein Bruder arbeitet in einem Büro.", "promptLang": "de", "answerLang": "en", "answer": "My brother works in an office", "bank": ["My", "brother", "works", "in", "an", "office", "sister", "shop"] },
+            { "type": "select_translation", "prompt": "doctor (female)", "promptLang": "en", "answerLang": "de", "correct": "die Ärztin", "options": ["die Ärztin", "der Arzt", "die Lehrerin", "die Krankenschwester"] },
+            { "type": "type_translation", "prompt": "I work in an office.", "promptLang": "en", "answerLang": "de", "accepted": ["Ich arbeite in einem Büro.", "Ich arbeite in einem Büro", "Ich arbeite im Büro."] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u05-s2",
+      "order": 2,
+      "title": "Weil & dass",
+      "tip": "In subordinate clauses with **weil** (*because*) and **dass** (*that*), the conjugated verb moves to the **END** of the clause: *Ich bleibe zu Hause, weil ich müde **bin***. Always put a comma before **weil** and **dass**. Use **weil** to give a reason and **dass** to report what someone thinks or says.",
+      "vocab": [
+        { "de": "weil", "en": "because", "pos": "conjunction" },
+        { "de": "dass", "en": "that", "pos": "conjunction" },
+        { "de": "denken", "en": "to think", "pos": "verb" },
+        { "de": "glauben", "en": "to believe", "pos": "verb" },
+        { "de": "der Chef", "en": "boss", "pos": "noun", "gender": "der" },
+        { "de": "der Kollege", "en": "colleague", "pos": "noun", "gender": "der" },
+        { "de": "die Besprechung", "en": "meeting", "pos": "noun", "gender": "die" },
+        { "de": "müde", "en": "tired", "pos": "adjective" },
+        { "de": "wichtig", "en": "important", "pos": "adjective" },
+        { "de": "krank", "en": "sick", "pos": "adjective" },
+        { "de": "das Gehalt", "en": "salary", "pos": "noun", "gender": "das" },
+        { "de": "spät", "en": "late", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u05-s2-l1",
+          "order": 1,
+          "title": "Gründe mit weil",
+          "xp": 15,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich bleibe zu Hause, ___ ich krank bin.", "correct": "weil", "options": ["weil", "und", "aber"], "translation": "I am staying home because I am sick." },
+            { "type": "select_translation", "prompt": "Er kommt nicht, weil er müde ist.", "promptLang": "de", "answerLang": "en", "correct": "He is not coming because he is tired", "options": ["He is not coming because he is tired", "He is coming because he is tired", "He is not coming and he is tired", "He is tired but he is coming"] },
+            { "type": "match_pairs", "pairs": [ {"de": "der Chef", "en": "boss"}, {"de": "der Kollege", "en": "colleague"}, {"de": "müde", "en": "tired"}, {"de": "krank", "en": "sick"}, {"de": "wichtig", "en": "important"} ] },
+            { "type": "listen_type", "audioText": "Ich gehe nach Hause, weil ich müde bin.", "accepted": ["Ich gehe nach Hause, weil ich müde bin."], "translation": "I am going home because I am tired." },
+            { "type": "word_bank", "prompt": "Sie arbeitet viel, weil die Arbeit wichtig ist.", "promptLang": "de", "answerLang": "en", "answer": "She works a lot because the work is important", "bank": ["She", "works", "a", "lot", "because", "the", "work", "is", "important", "tired"] },
+            { "type": "fill_blank", "sentence": "Mein Chef ist zufrieden, weil ich gut ___.", "correct": "arbeite", "options": ["arbeite", "arbeiten", "gearbeitet"], "translation": "My boss is satisfied because I work well." },
+            { "type": "type_translation", "prompt": "Ich bin müde, weil ich viel arbeite.", "promptLang": "de", "answerLang": "en", "accepted": ["I am tired because I work a lot", "I'm tired because I work a lot", "I am tired because I work a lot."] },
+            { "type": "select_translation", "prompt": "boss", "promptLang": "en", "answerLang": "de", "correct": "der Chef", "options": ["der Chef", "der Kollege", "die Besprechung", "das Gehalt"] }
+          ]
+        },
+        {
+          "id": "a2-u05-s2-l2",
+          "order": 2,
+          "title": "Meinungen mit dass",
+          "xp": 15,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich glaube, ___ mein Gehalt zu niedrig ist.", "correct": "dass", "options": ["dass", "weil", "ob"], "translation": "I believe that my salary is too low." },
+            { "type": "select_translation", "prompt": "Ich denke, dass die Besprechung wichtig ist.", "promptLang": "de", "answerLang": "en", "correct": "I think that the meeting is important", "options": ["I think that the meeting is important", "I think the meeting because important", "I know that the meeting is long", "I hope the meeting is short"] },
+            { "type": "match_pairs", "pairs": [ {"de": "denken", "en": "to think"}, {"de": "glauben", "en": "to believe"}, {"de": "die Besprechung", "en": "meeting"}, {"de": "das Gehalt", "en": "salary"}, {"de": "spät", "en": "late"} ] },
+            { "type": "listen_type", "audioText": "Ich glaube, dass mein Kollege krank ist.", "accepted": ["Ich glaube, dass mein Kollege krank ist."], "translation": "I believe that my colleague is sick." },
+            { "type": "word_bank", "prompt": "Er sagt, dass die Arbeit interessant ist.", "promptLang": "de", "answerLang": "en", "answer": "He says that the work is interesting", "bank": ["He", "says", "that", "the", "work", "is", "interesting", "boring", "because"] },
+            { "type": "type_translation", "prompt": "I think that he is right.", "promptLang": "en", "answerLang": "de", "accepted": ["Ich denke, dass er recht hat.", "Ich glaube, dass er recht hat.", "Ich denke, dass er Recht hat."] },
+            { "type": "fill_blank", "sentence": "Sie glaubt, dass die Besprechung zu ___ beginnt.", "correct": "spät", "options": ["spät", "wichtig", "krank"], "translation": "She believes that the meeting starts too late." },
+            { "type": "type_translation", "prompt": "Ich glaube, dass der Chef heute kommt.", "promptLang": "de", "answerLang": "en", "accepted": ["I believe that the boss is coming today", "I think that the boss is coming today", "I believe the boss is coming today"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

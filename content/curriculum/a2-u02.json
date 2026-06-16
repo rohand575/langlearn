@@ -1,0 +1,120 @@
+{
+  "id": "a2-u02",
+  "level": "A2",
+  "order": 2,
+  "title": "Geben und Zeigen",
+  "subtitle": "The Dative Case",
+  "description": "Master the dative case and dative prepositions to talk about giving and showing things to people.",
+  "color": "#FF9600",
+  "icon": "🎁",
+  "skills": [
+    {
+      "id": "a2-u02-s1",
+      "order": 1,
+      "title": "The Dative Case",
+      "tip": "The dative case marks the *indirect object* — the person who receives something. The articles change: **der → dem**, **die → der**, **das → dem**, and plural **die → den** (+n on the noun). Personal pronouns also change: ich → **mir**, du → **dir**, er → **ihm**, sie → **ihr**. For example: **Ich gebe dem Mann das Buch** (I give the man the book).",
+      "vocab": [
+        { "de": "geben", "en": "to give", "pos": "verb" },
+        { "de": "zeigen", "en": "to show", "pos": "verb" },
+        { "de": "schenken", "en": "to give (as a gift)", "pos": "verb" },
+        { "de": "der Mann", "en": "man", "pos": "noun", "gender": "der" },
+        { "de": "die Frau", "en": "woman", "pos": "noun", "gender": "die" },
+        { "de": "das Kind", "en": "child", "pos": "noun", "gender": "das" },
+        { "de": "das Geschenk", "en": "gift", "pos": "noun", "gender": "das" },
+        { "de": "das Buch", "en": "book", "pos": "noun", "gender": "das" },
+        { "de": "mir", "en": "to me", "pos": "pronoun" },
+        { "de": "dir", "en": "to you", "pos": "pronoun" },
+        { "de": "ihm", "en": "to him", "pos": "pronoun" },
+        { "de": "ihr", "en": "to her", "pos": "pronoun" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u02-s1-l1",
+          "order": 1,
+          "title": "Giving to people",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Ich gebe dem Mann das Buch.", "promptLang": "de", "answerLang": "en", "correct": "I give the man the book", "options": ["I give the man the book", "I give the woman the book", "The man gives me the book", "I show the man the book"] },
+            { "type": "fill_blank", "sentence": "Ich gebe ___ das Geschenk.", "correct": "dir", "options": ["dir", "du", "dich"], "translation": "I give you the gift." },
+            { "type": "select_translation", "prompt": "She gives the child a book.", "promptLang": "en", "answerLang": "de", "correct": "Sie gibt dem Kind ein Buch.", "options": ["Sie gibt dem Kind ein Buch.", "Sie gibt das Kind ein Buch.", "Sie gibt der Kind ein Buch.", "Sie gibt dem Kind einen Buch."] },
+            { "type": "word_bank", "prompt": "Er schenkt der Frau Blumen.", "promptLang": "de", "answerLang": "en", "answer": "He gives the woman flowers", "bank": ["He", "gives", "the", "woman", "flowers", "man", "shows"] },
+            { "type": "fill_blank", "sentence": "Wir zeigen ___ Frau das Foto.", "correct": "der", "options": ["der", "die", "dem"], "translation": "We show the woman the photo." },
+            { "type": "match_pairs", "pairs": [ {"de":"mir","en":"to me"}, {"de":"dir","en":"to you"}, {"de":"ihm","en":"to him"}, {"de":"ihr","en":"to her"}, {"de":"geben","en":"to give"} ] },
+            { "type": "type_translation", "prompt": "Sie gibt mir das Buch.", "promptLang": "de", "answerLang": "en", "accepted": ["She gives me the book", "She is giving me the book"] },
+            { "type": "listen_type", "audioText": "Ich gebe dem Kind das Geschenk.", "accepted": ["Ich gebe dem Kind das Geschenk."], "translation": "I give the child the gift." }
+          ]
+        },
+        {
+          "id": "a2-u02-s1-l2",
+          "order": 2,
+          "title": "Showing and gifting",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Kannst du mir das zeigen?", "promptLang": "de", "answerLang": "en", "correct": "Can you show me that?", "options": ["Can you show me that?", "Can you give me that?", "Can I show you that?", "Do you see that?"] },
+            { "type": "word_bank", "prompt": "Ich schenke ihm eine Uhr.", "promptLang": "de", "answerLang": "en", "answer": "I give him a watch", "bank": ["I", "give", "him", "a", "watch", "her", "show"] },
+            { "type": "fill_blank", "sentence": "Zeig ___ bitte das Foto!", "correct": "mir", "options": ["mir", "ich", "mich"], "translation": "Please show me the photo!" },
+            { "type": "type_translation", "prompt": "He gives her a gift.", "promptLang": "en", "answerLang": "de", "accepted": ["Er gibt ihr ein Geschenk.", "Er schenkt ihr ein Geschenk."] },
+            { "type": "select_translation", "prompt": "Das Kind zeigt dem Mann ein Bild.", "promptLang": "de", "answerLang": "en", "correct": "The child shows the man a picture", "options": ["The child shows the man a picture", "The man shows the child a picture", "The child gives the man a picture", "The child shows the woman a picture"] },
+            { "type": "match_pairs", "pairs": [ {"de":"der Mann","en":"man"}, {"de":"die Frau","en":"woman"}, {"de":"das Kind","en":"child"}, {"de":"das Geschenk","en":"gift"}, {"de":"zeigen","en":"to show"} ] },
+            { "type": "fill_blank", "sentence": "Ich schenke ___ Kind ein Spielzeug.", "correct": "dem", "options": ["dem", "das", "der"], "translation": "I give the child a toy." },
+            { "type": "listen_type", "audioText": "Sie zeigt mir die Stadt.", "accepted": ["Sie zeigt mir die Stadt."], "translation": "She shows me the city." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u02-s2",
+      "order": 2,
+      "title": "Dative Prepositions",
+      "tip": "Some prepositions *always* take the dative case: **mit** (with), **bei** (at/near), **zu** (to), **von** (from), **nach** (after/to), **aus** (out of/from). After these, articles become dative: **mit dem Bus**, **bei der Arbeit**, **zu dem (= zum) Arzt**. Watch the common contractions: **zu dem → zum**, **zu der → zur**, **bei dem → beim**, **von dem → vom**.",
+      "vocab": [
+        { "de": "mit", "en": "with", "pos": "preposition" },
+        { "de": "bei", "en": "at/near", "pos": "preposition" },
+        { "de": "zu", "en": "to", "pos": "preposition" },
+        { "de": "von", "en": "from/of", "pos": "preposition" },
+        { "de": "nach", "en": "after/to", "pos": "preposition" },
+        { "de": "aus", "en": "out of/from", "pos": "preposition" },
+        { "de": "der Bus", "en": "bus", "pos": "noun", "gender": "der" },
+        { "de": "die Arbeit", "en": "work", "pos": "noun", "gender": "die" },
+        { "de": "der Freund", "en": "friend", "pos": "noun", "gender": "der" },
+        { "de": "das Auto", "en": "car", "pos": "noun", "gender": "das" },
+        { "de": "die Schule", "en": "school", "pos": "noun", "gender": "die" },
+        { "de": "der Arzt", "en": "doctor", "pos": "noun", "gender": "der" }
+      ],
+      "lessons": [
+        {
+          "id": "a2-u02-s2-l1",
+          "order": 1,
+          "title": "mit, bei, zu",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Ich fahre mit dem Bus.", "promptLang": "de", "answerLang": "en", "correct": "I go by bus", "options": ["I go by bus", "I go by car", "I drive the bus", "I come from the bus"] },
+            { "type": "fill_blank", "sentence": "Ich wohne bei ___ Eltern.", "correct": "den", "options": ["den", "die", "dem"], "translation": "I live with my parents." },
+            { "type": "word_bank", "prompt": "Wir fahren mit dem Auto zur Schule.", "promptLang": "de", "answerLang": "en", "answer": "We drive to school by car", "bank": ["We", "drive", "to", "school", "by", "car", "bus", "from"] },
+            { "type": "select_translation", "prompt": "I am going to the doctor.", "promptLang": "en", "answerLang": "de", "correct": "Ich gehe zum Arzt.", "options": ["Ich gehe zum Arzt.", "Ich gehe zur Arzt.", "Ich gehe zu Arzt.", "Ich gehe bei Arzt."] },
+            { "type": "fill_blank", "sentence": "Sie ist bei ___ Arbeit.", "correct": "der", "options": ["der", "die", "dem"], "translation": "She is at work." },
+            { "type": "match_pairs", "pairs": [ {"de":"mit","en":"with"}, {"de":"bei","en":"at/near"}, {"de":"zu","en":"to"}, {"de":"von","en":"from"}, {"de":"nach","en":"after/to"} ] },
+            { "type": "type_translation", "prompt": "Ich gehe mit dem Freund zur Schule.", "promptLang": "de", "answerLang": "en", "accepted": ["I go to school with the friend", "I am going to school with the friend", "I go to school with my friend"] },
+            { "type": "listen_type", "audioText": "Ich fahre mit dem Bus zur Arbeit.", "accepted": ["Ich fahre mit dem Bus zur Arbeit."], "translation": "I go to work by bus." }
+          ]
+        },
+        {
+          "id": "a2-u02-s2-l2",
+          "order": 2,
+          "title": "von, nach, aus",
+          "xp": 15,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Ich komme aus der Schweiz.", "promptLang": "de", "answerLang": "en", "correct": "I come from Switzerland", "options": ["I come from Switzerland", "I am going to Switzerland", "I come from Sweden", "I live in Switzerland"] },
+            { "type": "word_bank", "prompt": "Nach der Arbeit gehe ich nach Hause.", "promptLang": "de", "answerLang": "en", "answer": "After work I go home", "bank": ["After", "work", "I", "go", "home", "before", "school"] },
+            { "type": "fill_blank", "sentence": "Das Geschenk ist von ___ Freund.", "correct": "dem", "options": ["dem", "der", "den"], "translation": "The gift is from my friend." },
+            { "type": "type_translation", "prompt": "I am coming from the doctor.", "promptLang": "en", "answerLang": "de", "accepted": ["Ich komme vom Arzt.", "Ich komme von dem Arzt."] },
+            { "type": "select_translation", "prompt": "Er kommt mit dem Auto aus der Stadt.", "promptLang": "de", "answerLang": "en", "correct": "He comes from the city by car", "options": ["He comes from the city by car", "He drives into the city", "He comes from the city by bus", "He goes to the city by car"] },
+            { "type": "match_pairs", "pairs": [ {"de":"der Bus","en":"bus"}, {"de":"die Arbeit","en":"work"}, {"de":"der Freund","en":"friend"}, {"de":"das Auto","en":"car"}, {"de":"der Arzt","en":"doctor"} ] },
+            { "type": "fill_blank", "sentence": "Wir fahren ___ dem Essen nach Hause.", "correct": "nach", "options": ["nach", "von", "aus"], "translation": "We go home after the meal." },
+            { "type": "listen_type", "audioText": "Nach der Schule fahre ich mit dem Freund nach Hause.", "accepted": ["Nach der Schule fahre ich mit dem Freund nach Hause."], "translation": "After school I go home with my friend." }
+          ]
+        }
+      ]
+    }
+  ]
+}

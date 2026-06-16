@@ -1,0 +1,22 @@
+{
+  "name": "fuchs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fuchs — a premium desktop app for learning German. Electron + React + TypeScript client with a Node/Express/Prisma backend.",
+  "author": "Fuchs",
+  "license": "MIT",
+  "scripts": {
+    "setup": "npm install && npm --prefix server install && npm --prefix desktop install && npm run db:setup",
+    "db:setup": "npm --prefix server run db:push && npm --prefix server run seed",
+    "db:reset": "npm --prefix server run db:reset && npm --prefix server run seed",
+    "dev": "concurrently -n server,desktop -c blue,magenta \"npm:dev:server\" \"npm:dev:desktop\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:desktop": "npm --prefix desktop run dev",
+    "build": "npm --prefix server run build && npm --prefix desktop run build",
+    "seed": "npm --prefix server run seed",
+    "start:server": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

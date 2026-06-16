@@ -1,0 +1,121 @@
+{
+  "id": "a1-u01",
+  "level": "A1",
+  "order": 1,
+  "title": "Erste Schritte",
+  "subtitle": "First Steps",
+  "description": "Learn to greet people, say goodbye, and introduce yourself in German, using both formal and informal language.",
+  "color": "#58CC02",
+  "icon": "👋",
+  "skills": [
+    {
+      "id": "a1-u01-s1",
+      "order": 1,
+      "title": "Greetings",
+      "tip": "German has different greetings for different times of day. Use **Guten Morgen** in the morning, **Guten Tag** during the day, and **Guten Abend** in the evening. The casual **Hallo** works *any* time, just like \"hi\" in English.",
+      "vocab": [
+        { "de": "hallo", "en": "hello", "pos": "interjection" },
+        { "de": "Guten Morgen", "en": "good morning", "pos": "phrase" },
+        { "de": "Guten Tag", "en": "good day / hello", "pos": "phrase" },
+        { "de": "Guten Abend", "en": "good evening", "pos": "phrase" },
+        { "de": "Gute Nacht", "en": "good night", "pos": "phrase" },
+        { "de": "tschüss", "en": "bye", "pos": "interjection" },
+        { "de": "auf Wiedersehen", "en": "goodbye", "pos": "phrase" },
+        { "de": "bis bald", "en": "see you soon", "pos": "phrase" },
+        { "de": "bis morgen", "en": "see you tomorrow", "pos": "phrase" },
+        { "de": "ja", "en": "yes", "pos": "adverb" },
+        { "de": "nein", "en": "no", "pos": "adverb" },
+        { "de": "danke", "en": "thanks", "pos": "interjection" },
+        { "de": "bitte", "en": "please / you're welcome", "pos": "interjection" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u01-s1-l1",
+          "order": 1,
+          "title": "Saying hello",
+          "xp": 10,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Hallo", "promptLang": "de", "answerLang": "en", "correct": "Hello", "options": ["Hello", "Goodbye", "Please", "Thank you"] },
+            { "type": "select_translation", "prompt": "Guten Morgen", "promptLang": "de", "answerLang": "en", "correct": "Good morning", "options": ["Good morning", "Good evening", "Good night", "Good day"] },
+            { "type": "match_pairs", "pairs": [ {"de": "hallo", "en": "hello"}, {"de": "Guten Morgen", "en": "good morning"}, {"de": "Guten Tag", "en": "good day"}, {"de": "Guten Abend", "en": "good evening"}, {"de": "Gute Nacht", "en": "good night"} ] },
+            { "type": "listen_type", "audioText": "Guten Morgen", "accepted": ["Guten Morgen"], "translation": "Good morning" },
+            { "type": "type_translation", "prompt": "Guten Tag", "promptLang": "de", "answerLang": "en", "accepted": ["Good day", "Hello", "Good afternoon"] },
+            { "type": "fill_blank", "sentence": "Guten ___! Wie geht es Ihnen?", "correct": "Tag", "options": ["Tag", "Nacht", "Morgen"], "translation": "Good day! How are you?" },
+            { "type": "select_translation", "prompt": "good evening", "promptLang": "en", "answerLang": "de", "correct": "Guten Abend", "options": ["Guten Abend", "Guten Morgen", "Gute Nacht", "Guten Tag"] },
+            { "type": "word_bank", "prompt": "Guten Abend!", "promptLang": "de", "answerLang": "en", "answer": "Good evening", "bank": ["Good", "evening", "morning", "night", "day"] }
+          ]
+        },
+        {
+          "id": "a1-u01-s1-l2",
+          "order": 2,
+          "title": "Saying goodbye",
+          "xp": 10,
+          "exercises": [
+            { "type": "select_translation", "prompt": "tschüss", "promptLang": "de", "answerLang": "en", "correct": "bye", "options": ["bye", "hello", "thanks", "yes"] },
+            { "type": "select_translation", "prompt": "auf Wiedersehen", "promptLang": "de", "answerLang": "en", "correct": "goodbye", "options": ["goodbye", "good morning", "see you soon", "please"] },
+            { "type": "fill_blank", "sentence": "Bis ___! Wir sehen uns morgen.", "correct": "morgen", "options": ["morgen", "bald", "Nacht"], "translation": "See you tomorrow! We'll see each other tomorrow." },
+            { "type": "word_bank", "prompt": "Bis bald!", "promptLang": "de", "answerLang": "en", "answer": "See you soon", "bank": ["See", "you", "soon", "tomorrow", "later"] },
+            { "type": "listen_type", "audioText": "Auf Wiedersehen", "accepted": ["Auf Wiedersehen"], "translation": "Goodbye" },
+            { "type": "type_translation", "prompt": "tschüss", "promptLang": "de", "answerLang": "en", "accepted": ["bye", "goodbye", "see you", "bye bye"] },
+            { "type": "match_pairs", "pairs": [ {"de": "tschüss", "en": "bye"}, {"de": "auf Wiedersehen", "en": "goodbye"}, {"de": "bis bald", "en": "see you soon"}, {"de": "bis morgen", "en": "see you tomorrow"}, {"de": "Gute Nacht", "en": "good night"} ] },
+            { "type": "select_translation", "prompt": "see you tomorrow", "promptLang": "en", "answerLang": "de", "correct": "bis morgen", "options": ["bis morgen", "bis bald", "tschüss", "Guten Tag"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-s2",
+      "order": 2,
+      "title": "Introductions",
+      "tip": "To say your name, use **ich heiße** (\"my name is\", literally \"I am called\"). To ask someone's name, say **wie heißt du?** (informal) or **wie heißen Sie?** (formal). Germans use the formal *Sie* with strangers and the informal *du* with friends.",
+      "vocab": [
+        { "de": "ich heiße", "en": "my name is", "pos": "phrase" },
+        { "de": "wie heißt du?", "en": "what's your name? (informal)", "pos": "phrase" },
+        { "de": "wie heißen Sie?", "en": "what's your name? (formal)", "pos": "phrase" },
+        { "de": "wie geht es dir?", "en": "how are you? (informal)", "pos": "phrase" },
+        { "de": "wie geht es Ihnen?", "en": "how are you? (formal)", "pos": "phrase" },
+        { "de": "gut", "en": "good / well", "pos": "adjective" },
+        { "de": "sehr gut", "en": "very good", "pos": "phrase" },
+        { "de": "schlecht", "en": "bad", "pos": "adjective" },
+        { "de": "und du?", "en": "and you? (informal)", "pos": "phrase" },
+        { "de": "der Name", "en": "name", "pos": "noun", "gender": "der" },
+        { "de": "freut mich", "en": "nice to meet you", "pos": "phrase" },
+        { "de": "willkommen", "en": "welcome", "pos": "interjection" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u01-s2-l1",
+          "order": 1,
+          "title": "What's your name?",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ Anna.", "correct": "heiße", "options": ["heiße", "heißt", "heißen"], "translation": "My name is Anna." },
+            { "type": "select_translation", "prompt": "wie heißt du?", "promptLang": "de", "answerLang": "en", "correct": "What's your name?", "options": ["What's your name?", "How are you?", "Where are you from?", "Who are you?"] },
+            { "type": "word_bank", "prompt": "Ich heiße Anna.", "promptLang": "de", "answerLang": "en", "answer": "My name is Anna", "bank": ["My", "name", "is", "Anna", "your", "are"] },
+            { "type": "listen_type", "audioText": "Wie heißt du?", "accepted": ["Wie heißt du?", "Wie heißt du"], "translation": "What's your name?" },
+            { "type": "match_pairs", "pairs": [ {"de": "ich heiße", "en": "my name is"}, {"de": "wie heißt du?", "en": "what's your name?"}, {"de": "der Name", "en": "name"}, {"de": "freut mich", "en": "nice to meet you"}, {"de": "willkommen", "en": "welcome"} ] },
+            { "type": "type_translation", "prompt": "freut mich", "promptLang": "de", "answerLang": "en", "accepted": ["nice to meet you", "pleased to meet you", "nice to meet you too"] },
+            { "type": "select_translation", "prompt": "welcome", "promptLang": "en", "answerLang": "de", "correct": "willkommen", "options": ["willkommen", "freut mich", "tschüss", "danke"] },
+            { "type": "fill_blank", "sentence": "Wie ___ Sie?", "correct": "heißen", "options": ["heißen", "heißt", "heiße"], "translation": "What's your name? (formal)" }
+          ]
+        },
+        {
+          "id": "a1-u01-s2-l2",
+          "order": 2,
+          "title": "How are you?",
+          "xp": 10,
+          "exercises": [
+            { "type": "select_translation", "prompt": "wie geht es dir?", "promptLang": "de", "answerLang": "en", "correct": "How are you?", "options": ["How are you?", "What's your name?", "Where do you live?", "Who is that?"] },
+            { "type": "match_pairs", "pairs": [ {"de": "gut", "en": "good"}, {"de": "sehr gut", "en": "very good"}, {"de": "schlecht", "en": "bad"}, {"de": "und du?", "en": "and you?"}, {"de": "danke", "en": "thanks"} ] },
+            { "type": "fill_blank", "sentence": "Mir geht es ___, danke.", "correct": "gut", "options": ["gut", "schlecht", "Name"], "translation": "I'm well, thanks." },
+            { "type": "word_bank", "prompt": "Wie geht es dir?", "promptLang": "de", "answerLang": "en", "answer": "How are you", "bank": ["How", "are", "you", "is", "name", "what"] },
+            { "type": "listen_type", "audioText": "Sehr gut, danke", "accepted": ["Sehr gut, danke", "Sehr gut danke"], "translation": "Very good, thanks" },
+            { "type": "type_translation", "prompt": "schlecht", "promptLang": "de", "answerLang": "en", "accepted": ["bad", "badly", "not good"] },
+            { "type": "select_translation", "prompt": "and you? (informal)", "promptLang": "en", "answerLang": "de", "correct": "und du?", "options": ["und du?", "und Sie?", "wie geht's?", "wer bist du?"] },
+            { "type": "fill_blank", "sentence": "Wie geht es ___? (formal)", "correct": "Ihnen", "options": ["Ihnen", "dir", "du"], "translation": "How are you? (formal)" }
+          ]
+        }
+      ]
+    }
+  ]
+}

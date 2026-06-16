@@ -1,0 +1,122 @@
+{
+  "id": "a1-u06",
+  "level": "A1",
+  "order": 6,
+  "title": "Mein Tag",
+  "subtitle": "My Day",
+  "description": "Describe your daily routine, tell the time, and use regular and separable verbs in the present tense.",
+  "color": "#2B70C9",
+  "icon": "⏰",
+  "skills": [
+    {
+      "id": "a1-u06-s1",
+      "order": 1,
+      "title": "Daily routine",
+      "tip": "Regular German verbs follow a clear pattern. Take the stem and add endings: **ich mache** (-e), **du machst** (-st), **er macht** (-t), **wir machen** (-en). This works for *machen* (to do), *spielen* (to play), *lernen* (to learn), and many more.",
+      "vocab": [
+        { "de": "machen", "en": "to do / make", "pos": "verb" },
+        { "de": "arbeiten", "en": "to work", "pos": "verb" },
+        { "de": "lernen", "en": "to learn", "pos": "verb" },
+        { "de": "spielen", "en": "to play", "pos": "verb" },
+        { "de": "wohnen", "en": "to live", "pos": "verb" },
+        { "de": "schlafen", "en": "to sleep", "pos": "verb" },
+        { "de": "essen", "en": "to eat", "pos": "verb" },
+        { "de": "der Morgen", "en": "morning", "pos": "noun", "gender": "der" },
+        { "de": "der Tag", "en": "day", "pos": "noun", "gender": "der" },
+        { "de": "der Abend", "en": "evening", "pos": "noun", "gender": "der" },
+        { "de": "die Arbeit", "en": "work", "pos": "noun", "gender": "die" },
+        { "de": "die Schule", "en": "school", "pos": "noun", "gender": "die" },
+        { "de": "heute", "en": "today", "pos": "adverb" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u06-s1-l1",
+          "order": 1,
+          "title": "What I do",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ in Berlin.", "correct": "wohne", "options": ["wohne", "wohnst", "wohnt"], "translation": "I live in Berlin." },
+            { "type": "fill_blank", "sentence": "Du ___ Deutsch.", "correct": "lernst", "options": ["lernst", "lerne", "lernt"], "translation": "You learn German." },
+            { "type": "match_pairs", "pairs": [ {"de": "machen", "en": "to do"}, {"de": "arbeiten", "en": "to work"}, {"de": "lernen", "en": "to learn"}, {"de": "spielen", "en": "to play"}, {"de": "wohnen", "en": "to live"} ] },
+            { "type": "select_translation", "prompt": "arbeiten", "promptLang": "de", "answerLang": "en", "correct": "to work", "options": ["to work", "to play", "to learn", "to sleep"] },
+            { "type": "listen_type", "audioText": "Ich wohne in Berlin", "accepted": ["Ich wohne in Berlin"], "translation": "I live in Berlin" },
+            { "type": "word_bank", "prompt": "Ich lerne Deutsch.", "promptLang": "de", "answerLang": "en", "answer": "I learn German", "bank": ["I", "learn", "German", "play", "work", "the"] },
+            { "type": "type_translation", "prompt": "spielen", "promptLang": "de", "answerLang": "en", "accepted": ["to play", "play"] },
+            { "type": "select_translation", "prompt": "to live", "promptLang": "en", "answerLang": "de", "correct": "wohnen", "options": ["wohnen", "arbeiten", "lernen", "machen"] }
+          ]
+        },
+        {
+          "id": "a1-u06-s1-l2",
+          "order": 2,
+          "title": "Morning to evening",
+          "xp": 10,
+          "exercises": [
+            { "type": "match_pairs", "pairs": [ {"de": "der Morgen", "en": "morning"}, {"de": "der Tag", "en": "day"}, {"de": "der Abend", "en": "evening"}, {"de": "die Arbeit", "en": "work"}, {"de": "die Schule", "en": "school"} ] },
+            { "type": "select_translation", "prompt": "heute", "promptLang": "de", "answerLang": "en", "correct": "today", "options": ["today", "tomorrow", "morning", "day"] },
+            { "type": "fill_blank", "sentence": "Am Abend ___ ich.", "correct": "schlafe", "options": ["schlafe", "schläfst", "schlafen"], "translation": "In the evening I sleep." },
+            { "type": "listen_type", "audioText": "Heute arbeite ich", "accepted": ["Heute arbeite ich"], "translation": "Today I work" },
+            { "type": "word_bank", "prompt": "Ich arbeite heute.", "promptLang": "de", "answerLang": "en", "answer": "I work today", "bank": ["I", "work", "today", "play", "sleep", "tomorrow"] },
+            { "type": "type_translation", "prompt": "die Schule", "promptLang": "de", "answerLang": "en", "accepted": ["school", "the school"] },
+            { "type": "select_translation", "prompt": "evening", "promptLang": "en", "answerLang": "de", "correct": "der Abend", "options": ["der Abend", "der Morgen", "der Tag", "die Arbeit"] },
+            { "type": "fill_blank", "sentence": "Am ___ trinke ich Kaffee.", "correct": "Morgen", "options": ["Morgen", "Abend", "Schule"], "translation": "In the morning I drink coffee." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u06-s2",
+      "order": 2,
+      "title": "Time & separable verbs",
+      "tip": "Separable verbs split in a sentence: the prefix jumps to the end. **aufstehen** (to get up) becomes *Ich **stehe** um sieben Uhr **auf***. To tell time, use **Uhr**: *Es ist drei Uhr* (It's three o'clock).",
+      "vocab": [
+        { "de": "aufstehen", "en": "to get up", "pos": "verb" },
+        { "de": "einkaufen", "en": "to shop", "pos": "verb" },
+        { "de": "fernsehen", "en": "to watch TV", "pos": "verb" },
+        { "de": "anrufen", "en": "to call", "pos": "verb" },
+        { "de": "die Uhr", "en": "clock / o'clock", "pos": "noun", "gender": "die" },
+        { "de": "die Zeit", "en": "time", "pos": "noun", "gender": "die" },
+        { "de": "die Stunde", "en": "hour", "pos": "noun", "gender": "die" },
+        { "de": "die Minute", "en": "minute", "pos": "noun", "gender": "die" },
+        { "de": "Wie spät ist es?", "en": "What time is it?", "pos": "phrase" },
+        { "de": "Es ist ... Uhr", "en": "It is ... o'clock", "pos": "phrase" },
+        { "de": "halb", "en": "half", "pos": "adverb" },
+        { "de": "früh", "en": "early", "pos": "adjective" },
+        { "de": "spät", "en": "late", "pos": "adjective" }
+      ],
+      "lessons": [
+        {
+          "id": "a1-u06-s2-l1",
+          "order": 1,
+          "title": "Telling time",
+          "xp": 10,
+          "exercises": [
+            { "type": "select_translation", "prompt": "Wie spät ist es?", "promptLang": "de", "answerLang": "en", "correct": "What time is it?", "options": ["What time is it?", "How old are you?", "Where are you?", "What is that?"] },
+            { "type": "fill_blank", "sentence": "Es ist drei ___.", "correct": "Uhr", "options": ["Uhr", "Zeit", "halb"], "translation": "It is three o'clock." },
+            { "type": "match_pairs", "pairs": [ {"de": "die Uhr", "en": "clock"}, {"de": "die Zeit", "en": "time"}, {"de": "die Stunde", "en": "hour"}, {"de": "die Minute", "en": "minute"}, {"de": "halb", "en": "half"} ] },
+            { "type": "listen_type", "audioText": "Es ist zehn Uhr", "accepted": ["Es ist zehn Uhr"], "translation": "It is ten o'clock" },
+            { "type": "word_bank", "prompt": "Wie spät ist es?", "promptLang": "de", "answerLang": "en", "answer": "What time is it", "bank": ["What", "time", "is", "it", "how", "late"] },
+            { "type": "type_translation", "prompt": "die Stunde", "promptLang": "de", "answerLang": "en", "accepted": ["hour", "the hour"] },
+            { "type": "select_translation", "prompt": "early", "promptLang": "en", "answerLang": "de", "correct": "früh", "options": ["früh", "spät", "halb", "Zeit"] },
+            { "type": "fill_blank", "sentence": "Es ist ___ acht. (7:30)", "correct": "halb", "options": ["halb", "Uhr", "spät"], "translation": "It is half past seven." }
+          ]
+        },
+        {
+          "id": "a1-u06-s2-l2",
+          "order": 2,
+          "title": "Separable verbs",
+          "xp": 10,
+          "exercises": [
+            { "type": "fill_blank", "sentence": "Ich ___ um sieben Uhr auf.", "correct": "stehe", "options": ["stehe", "aufstehe", "steht"], "translation": "I get up at seven o'clock." },
+            { "type": "match_pairs", "pairs": [ {"de": "aufstehen", "en": "to get up"}, {"de": "einkaufen", "en": "to shop"}, {"de": "fernsehen", "en": "to watch TV"}, {"de": "anrufen", "en": "to call"}, {"de": "spät", "en": "late"} ] },
+            { "type": "select_translation", "prompt": "einkaufen", "promptLang": "de", "answerLang": "en", "correct": "to shop", "options": ["to shop", "to get up", "to call", "to watch TV"] },
+            { "type": "fill_blank", "sentence": "Ich ___ am Abend fern.", "correct": "sehe", "options": ["sehe", "fernsehe", "sieht"], "translation": "I watch TV in the evening." },
+            { "type": "listen_type", "audioText": "Ich stehe früh auf", "accepted": ["Ich stehe früh auf"], "translation": "I get up early" },
+            { "type": "word_bank", "prompt": "Ich kaufe heute ein.", "promptLang": "de", "answerLang": "en", "answer": "I go shopping today", "bank": ["I", "go", "shopping", "today", "get", "up"] },
+            { "type": "type_translation", "prompt": "anrufen", "promptLang": "de", "answerLang": "en", "accepted": ["to call", "call", "to phone"] },
+            { "type": "select_translation", "prompt": "to get up", "promptLang": "en", "answerLang": "de", "correct": "aufstehen", "options": ["aufstehen", "einkaufen", "fernsehen", "anrufen"] }
+          ]
+        }
+      ]
+    }
+  ]
+}
